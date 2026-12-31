@@ -1,0 +1,22 @@
+{
+  "mods": {
+    "justin_bailey": {
+      "name": "Justin Bailey",
+      "author": "Auximines & Artheau",
+      "description": "Changes Samus' sprites to her 'Justin Bailey' outfit, from the famous 'Metroid' (NES) easter egg.",
+      "revision": 1,
+      "tags": ["graphics"],
+      "previews": ["preview/preview1.png"],
+      "options": []
+    },
+    "zero_suit_samus": {
+      "name": "Zero Suit Samus",
+      "author": "Jonacrab",
+      "description": "Changes Samus' sprites to her Zero Suit, as seen in 'Metroid: Zero Mission'.",
+      "revision": 1,
+      "tags": ["graphics"],
+      "previews": ["preview/preview1.png"],
+      "options": []
+    }
+  }
+}
