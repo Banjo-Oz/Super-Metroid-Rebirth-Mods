@@ -5,7 +5,7 @@
       "author": "Auximines & Artheau",
       "description": "Changes Samus' sprites to her 'Justin Bailey' outfit, as seen in the original NES 'Metroid' easter egg. Original art by Auximines, tweaked by Artheau.",
       "revision": 1,
-      "tags": ["graphics"],
+      "tags": ["skins"],
       "previews": ["preview/preview1.png"],
       "options": []
     },
@@ -14,7 +14,7 @@
       "author": "Jonacrab",
       "description": "Changes Samus' sprites to her Zero Suit, as seen in 'Metroid: Zero Mission'.",
       "revision": 1,
-      "tags": ["graphics"],
+      "tags": ["skins"],
       "previews": ["preview/preview1.png"],
       "options": []
     }
