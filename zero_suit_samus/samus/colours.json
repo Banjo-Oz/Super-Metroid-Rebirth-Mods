@@ -1,0 +1,4334 @@
+{
+  "shades": {
+    "charged_shot_glow_0": {
+      "samus/body": {
+        "dead10/65": "ffff00",
+        "e7d610/66": "ffff00",
+        "ffff8c/67": "ffff00",
+        "ff63f7/68": "ffff00",
+        "d6945a/69": "ffff00",
+        "ffc68c/70": "ffff00",
+        "427b84/71": "ffff00",
+        "6b9ca5/72": "ffff00",
+        "8cbdc6/73": "ffff00",
+        "084273/74": "ffff00",
+        "105294/75": "ffff00",
+        "0863b5/76": "ffff00",
+        "188cd6/77": "ffff00",
+        "29a5ef/78": "ffff00",
+        "4ac6ff/79": "ffff00"
+      }
+    },
+    "hyper_shot_9": {
+      "samus/body": {
+        "dead10/65": "ce317b",
+        "e7d610/66": "ce317b",
+        "ffff8c/67": "e74a94",
+        "ff63f7/68": "f75aa5",
+        "d6945a/69": "de428c",
+        "ffc68c/70": "ef529c",
+        "427b84/71": "ce317b",
+        "6b9ca5/72": "d63984",
+        "8cbdc6/73": "e74a94",
+        "084273/74": "b51863",
+        "105294/75": "bd216b",
+        "0863b5/76": "bd216b",
+        "188cd6/77": "c62973",
+        "29a5ef/78": "ce317b",
+        "4ac6ff/79": "e74a94"
+      }
+    },
+    "hyper_shot_8": {
+      "samus/body": {
+        "dead10/65": "b521b5",
+        "e7d610/66": "b521b5",
+        "ffff8c/67": "ce39ce",
+        "ff63f7/68": "de4ade",
+        "d6945a/69": "c631c6",
+        "ffc68c/70": "d642d6",
+        "427b84/71": "b521b5",
+        "6b9ca5/72": "bd29bd",
+        "8cbdc6/73": "ce39ce",
+        "084273/74": "9c089c",
+        "105294/75": "a510a5",
+        "0863b5/76": "a510a5",
+        "188cd6/77": "ad18ad",
+        "29a5ef/78": "b521b5",
+        "4ac6ff/79": "ce39ce"
+      }
+    },
+    "hyper_shot_7": {
+      "samus/body": {
+        "dead10/65": "7352b5",
+        "e7d610/66": "7352b5",
+        "ffff8c/67": "8c6bce",
+        "ff63f7/68": "9c7bde",
+        "d6945a/69": "8463c6",
+        "ffc68c/70": "9473d6",
+        "427b84/71": "7352b5",
+        "6b9ca5/72": "7b5abd",
+        "8cbdc6/73": "8c6bce",
+        "084273/74": "5a399c",
+        "105294/75": "6342a5",
+        "0863b5/76": "6342a5",
+        "188cd6/77": "6b4aad",
+        "29a5ef/78": "7352b5",
+        "4ac6ff/79": "8c6bce"
+      }
+    },
+    "hyper_shot_6": {
+      "samus/body": {
+        "dead10/65": "2984a5",
+        "e7d610/66": "2984a5",
+        "ffff8c/67": "429cbd",
+        "ff63f7/68": "52adce",
+        "d6945a/69": "3994b5",
+        "ffc68c/70": "4aa5c6",
+        "427b84/71": "2984a5",
+        "6b9ca5/72": "318cad",
+        "8cbdc6/73": "429cbd",
+        "084273/74": "106b8c",
+        "105294/75": "187394",
+        "0863b5/76": "187394",
+        "188cd6/77": "217b9c",
+        "29a5ef/78": "2984a5",
+        "4ac6ff/79": "429cbd"
+      }
+    },
+    "hyper_shot_5": {
+      "samus/body": {
+        "dead10/65": "29a563",
+        "e7d610/66": "29a563",
+        "ffff8c/67": "42bd7b",
+        "ff63f7/68": "52ce8c",
+        "d6945a/69": "39bd73",
+        "ffc68c/70": "4ac684",
+        "427b84/71": "29ad63",
+        "6b9ca5/72": "31b56b",
+        "8cbdc6/73": "42bd7b",
+        "084273/74": "10944a",
+        "105294/75": "189452",
+        "0863b5/76": "189c52",
+        "188cd6/77": "21a55a",
+        "29a5ef/78": "29ad63",
+        "4ac6ff/79": "42c67b"
+      }
+    },
+    "hyper_shot_4": {
+      "samus/body": {
+        "dead10/65": "21ff21",
+        "e7d610/66": "21ff21",
+        "ffff8c/67": "39ff39",
+        "ff63f7/68": "4aff4a",
+        "d6945a/69": "31ff31",
+        "ffc68c/70": "42ff42",
+        "427b84/71": "21ff21",
+        "6b9ca5/72": "29ff29",
+        "8cbdc6/73": "39ff39",
+        "084273/74": "08ef08",
+        "105294/75": "10f710",
+        "0863b5/76": "10f710",
+        "188cd6/77": "18ff18",
+        "29a5ef/78": "21ff21",
+        "4ac6ff/79": "39ff39"
+      }
+    },
+    "hyper_shot_3": {
+      "samus/body": {
+        "dead10/65": "7bff21",
+        "e7d610/66": "7bff21",
+        "ffff8c/67": "94ff39",
+        "ff63f7/68": "a5ff4a",
+        "d6945a/69": "8cff31",
+        "ffc68c/70": "9cff42",
+        "427b84/71": "7bff21",
+        "6b9ca5/72": "84ff29",
+        "8cbdc6/73": "94ff39",
+        "084273/74": "63ef08",
+        "105294/75": "6bf710",
+        "0863b5/76": "6bf710",
+        "188cd6/77": "73ff18",
+        "29a5ef/78": "7bff21",
+        "4ac6ff/79": "94ff39"
+      }
+    },
+    "hyper_shot_2": {
+      "samus/body": {
+        "dead10/65": "ffff21",
+        "e7d610/66": "ffff21",
+        "ffff8c/67": "ffff39",
+        "ff63f7/68": "ffff4a",
+        "d6945a/69": "ffff31",
+        "ffc68c/70": "ffff42",
+        "427b84/71": "ffff21",
+        "6b9ca5/72": "ffff29",
+        "8cbdc6/73": "ffff39",
+        "084273/74": "efef08",
+        "105294/75": "f7f710",
+        "0863b5/76": "f7f710",
+        "188cd6/77": "ffff18",
+        "29a5ef/78": "ffff21",
+        "4ac6ff/79": "ffff39"
+      }
+    },
+    "hyper_shot_1": {
+      "samus/body": {
+        "dead10/65": "ff8c31",
+        "e7d610/66": "ff8c31",
+        "ffff8c/67": "ffa54a",
+        "ff63f7/68": "ffb55a",
+        "d6945a/69": "ff9c42",
+        "ffc68c/70": "ffad52",
+        "427b84/71": "ff8c31",
+        "6b9ca5/72": "ff9439",
+        "8cbdc6/73": "ffa54a",
+        "084273/74": "ef7318",
+        "105294/75": "f77b21",
+        "0863b5/76": "f77b21",
+        "188cd6/77": "ff8429",
+        "29a5ef/78": "ff8c31",
+        "4ac6ff/79": "ffa54a"
+      }
+    },
+    "hyper_shot_0": {
+      "samus/body": {
+        "dead10/65": "ff4242",
+        "e7d610/66": "ff4242",
+        "ffff8c/67": "ff5a5a",
+        "ff63f7/68": "ff6b6b",
+        "d6945a/69": "ff5252",
+        "ffc68c/70": "ff6363",
+        "427b84/71": "ff4242",
+        "6b9ca5/72": "ff4a4a",
+        "8cbdc6/73": "ff5a5a",
+        "084273/74": "ef2929",
+        "105294/75": "f73131",
+        "0863b5/76": "f73131",
+        "188cd6/77": "ff3939",
+        "29a5ef/78": "ff4242",
+        "4ac6ff/79": "ff5a5a"
+      }
+    },
+    "visor_xray_widening_0": {
+      "samus/body": {
+        "ff63f7/68": "ff63f7"
+      }
+    },
+    "visor_xray_widening_1": {
+      "samus/body": {
+        "ff63f7/68": "de52ce"
+      }
+    },
+    "visor_xray_widening_2": {
+      "samus/body": {
+        "ff63f7/68": "b542ad"
+      }
+    },
+    "speed_booster_power_0": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "speed_booster_power_1": {
+      "samus/body": {
+        "dead10/65": "dead63",
+        "e7d610/66": "e7d663",
+        "ffff8c/67": "ffffde",
+        "ff63f7/68": "ff63ff",
+        "d6945a/69": "d694ad",
+        "ffc68c/70": "ffc6de",
+        "427b84/71": "427bd6",
+        "6b9ca5/72": "6b9cf7",
+        "8cbdc6/73": "8cbdff",
+        "084273/74": "0842c6",
+        "105294/75": "1052e7",
+        "0863b5/76": "0863ff",
+        "188cd6/77": "188cff",
+        "29a5ef/78": "29a5ff",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "speed_booster_power_2": {
+      "samus/body": {
+        "dead10/65": "ded6b5",
+        "e7d610/66": "e7ffb5",
+        "ffff8c/67": "ffffff",
+        "ff63f7/68": "ff8cff",
+        "d6945a/69": "d6bdff",
+        "ffc68c/70": "ffefff",
+        "427b84/71": "42a5ff",
+        "6b9ca5/72": "6bc6ff",
+        "8cbdc6/73": "8ce7ff",
+        "084273/74": "086bff",
+        "105294/75": "107bff",
+        "0863b5/76": "088cff",
+        "188cd6/77": "18b5ff",
+        "29a5ef/78": "29ceff",
+        "4ac6ff/79": "4aefff"
+      }
+    },
+    "speed_booster_power_3": {
+      "samus/body": {
+        "dead10/65": "efffff",
+        "e7d610/66": "f7ffff",
+        "ffff8c/67": "ffffff",
+        "ff63f7/68": "ffceff",
+        "d6945a/69": "e7f7ff",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "52deff",
+        "6b9ca5/72": "84ffff",
+        "8cbdc6/73": "a5ffff",
+        "084273/74": "18adff",
+        "105294/75": "21bdff",
+        "0863b5/76": "18ceff",
+        "188cd6/77": "31efff",
+        "29a5ef/78": "39ffff",
+        "4ac6ff/79": "5affff"
+      }
+    },
+    "speed_booster_past_end_power_0": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "speed_booster_past_end_power_1": {
+      "samus/body": {
+        "dead10/65": "a5317b",
+        "e7d610/66": "de426b",
+        "ffff8c/67": "ff7bad",
+        "ff63f7/68": "ff63ff",
+        "d6945a/69": "d694ad",
+        "ffc68c/70": "ffc6de",
+        "427b84/71": "427bd6",
+        "6b9ca5/72": "6b9cf7",
+        "8cbdc6/73": "8cbdff",
+        "084273/74": "10187b",
+        "105294/75": "29298c",
+        "0863b5/76": "31319c",
+        "188cd6/77": "4a4ab5",
+        "29a5ef/78": "525ac6",
+        "4ac6ff/79": "8c8cef"
+      }
+    },
+    "speed_booster_varia_0": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "speed_booster_varia_1": {
+      "samus/body": {
+        "dead10/65": "a5317b",
+        "e7d610/66": "de426b",
+        "ffff8c/67": "ff7bad",
+        "ff63f7/68": "ff63ff",
+        "d6945a/69": "d694ad",
+        "ffc68c/70": "ffc6de",
+        "427b84/71": "427bd6",
+        "6b9ca5/72": "6b9cf7",
+        "8cbdc6/73": "8cbdff",
+        "084273/74": "10187b",
+        "105294/75": "29298c",
+        "0863b5/76": "31319c",
+        "188cd6/77": "4a4ab5",
+        "29a5ef/78": "525ac6",
+        "4ac6ff/79": "8c8cef"
+      }
+    },
+    "speed_booster_varia_2": {
+      "samus/body": {
+        "dead10/65": "a55ace",
+        "e7d610/66": "de6bbd",
+        "ffff8c/67": "ffa5ff",
+        "ff63f7/68": "ff8cff",
+        "d6945a/69": "d6bdff",
+        "ffc68c/70": "ffefff",
+        "427b84/71": "42a5ff",
+        "6b9ca5/72": "6bc6ff",
+        "8cbdc6/73": "8ce7ff",
+        "084273/74": "1042ce",
+        "105294/75": "2952de",
+        "0863b5/76": "315aef",
+        "188cd6/77": "4a73ff",
+        "29a5ef/78": "5284ff",
+        "4ac6ff/79": "8cb5ff"
+      }
+    },
+    "speed_booster_varia_3": {
+      "samus/body": {
+        "dead10/65": "bd9cff",
+        "e7d610/66": "efadff",
+        "ffff8c/67": "ffe7ff",
+        "ff63f7/68": "ffceff",
+        "d6945a/69": "e7f7ff",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "52deff",
+        "6b9ca5/72": "84ffff",
+        "8cbdc6/73": "a5ffff",
+        "084273/74": "297bff",
+        "105294/75": "398cff",
+        "0863b5/76": "429cff",
+        "188cd6/77": "5ab5ff",
+        "29a5ef/78": "6bc6ff",
+        "4ac6ff/79": "9cf7ff"
+      }
+    },
+    "speed_booster_past_end_varia_0": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "speed_booster_past_end_varia_1": {
+      "samus/body": {
+        "dead10/65": "219484",
+        "e7d610/66": "08b58c",
+        "ffff8c/67": "73d6e7",
+        "ff63f7/68": "52e7b5",
+        "d6945a/69": "d694ad",
+        "ffc68c/70": "ffc6de",
+        "427b84/71": "427bd6",
+        "6b9ca5/72": "6b9cf7",
+        "8cbdc6/73": "8cbdff",
+        "084273/74": "5a0084",
+        "105294/75": "7b008c",
+        "0863b5/76": "a500b5",
+        "188cd6/77": "c610d6",
+        "29a5ef/78": "d610ff",
+        "4ac6ff/79": "f78cff"
+      }
+    },
+    "speed_booster_gravity_0": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "speed_booster_gravity_1": {
+      "samus/body": {
+        "dead10/65": "219484",
+        "e7d610/66": "08b58c",
+        "ffff8c/67": "73d6e7",
+        "ff63f7/68": "52e7b5",
+        "d6945a/69": "d694ad",
+        "ffc68c/70": "ffc6de",
+        "427b84/71": "427bd6",
+        "6b9ca5/72": "6b9cf7",
+        "8cbdc6/73": "8cbdff",
+        "084273/74": "5a0084",
+        "105294/75": "7b008c",
+        "0863b5/76": "a500b5",
+        "188cd6/77": "c610d6",
+        "29a5ef/78": "d610ff",
+        "4ac6ff/79": "f78cff"
+      }
+    },
+    "speed_booster_gravity_2": {
+      "samus/body": {
+        "dead10/65": "21bdd6",
+        "e7d610/66": "08dede",
+        "ffff8c/67": "73ffff",
+        "ff63f7/68": "52ffff",
+        "d6945a/69": "d6bdff",
+        "ffc68c/70": "ffefff",
+        "427b84/71": "42a5ff",
+        "6b9ca5/72": "6bc6ff",
+        "8cbdc6/73": "8ce7ff",
+        "084273/74": "5a29d6",
+        "105294/75": "7b29de",
+        "0863b5/76": "a529ff",
+        "188cd6/77": "c639ff",
+        "29a5ef/78": "d639ff",
+        "4ac6ff/79": "f7b5ff"
+      }
+    },
+    "speed_booster_gravity_3": {
+      "samus/body": {
+        "dead10/65": "39ffff",
+        "e7d610/66": "18ffff",
+        "ffff8c/67": "8cffff",
+        "ff63f7/68": "6bffff",
+        "d6945a/69": "e7f7ff",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "52deff",
+        "6b9ca5/72": "84ffff",
+        "8cbdc6/73": "a5ffff",
+        "084273/74": "7363ff",
+        "105294/75": "946bff",
+        "0863b5/76": "bd6bff",
+        "188cd6/77": "d673ff",
+        "29a5ef/78": "ef7bff",
+        "4ac6ff/79": "ffefff"
+      }
+    },
+    "speed_booster_past_end_gravity_0": {
+      "samus/body": {
+        "dead10/65": "000000",
+        "e7d610/66": "000000",
+        "ffff8c/67": "000000",
+        "ff63f7/68": "000000",
+        "d6945a/69": "000000",
+        "ffc68c/70": "000000",
+        "427b84/71": "000000",
+        "6b9ca5/72": "000000",
+        "8cbdc6/73": "000000",
+        "084273/74": "000000",
+        "105294/75": "000000",
+        "0863b5/76": "000000",
+        "188cd6/77": "000000",
+        "29a5ef/78": "000000",
+        "4ac6ff/79": "000000"
+      }
+    },
+    "speed_booster_past_end_gravity_1": {
+      "samus/body": {
+        "dead10/65": "526b10",
+        "e7d610/66": "843900",
+        "ffff8c/67": "847394",
+        "ff63f7/68": "efad73",
+        "d6945a/69": "4a7352",
+        "ffc68c/70": "ff3900",
+        "427b84/71": "6b215a",
+        "6b9ca5/72": "520000",
+        "8cbdc6/73": "c64a5a",
+        "084273/74": "e78410",
+        "105294/75": "528410",
+        "0863b5/76": "528452",
+        "188cd6/77": "ff295a",
+        "29a5ef/78": "b56b21",
+        "4ac6ff/79": "4aceff"
+      }
+    },
+    "hyper_beam_cycle_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "ff84ce",
+        "314263/99": "ff426b",
+        "18294a/100": "ff0000",
+        "a56b42/101": "ffcece",
+        "ffe7bd/102": "ff9c9c",
+        "ffc68c/103": "ff6363",
+        "d6945a/104": "ff3131"
+      }
+    },
+    "hyper_beam_cycle_1": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "efad6b",
+        "314263/99": "de6339",
+        "18294a/100": "ce3100",
+        "a56b42/101": "ffe7d6",
+        "ffe7bd/102": "ffce9c",
+        "ffc68c/103": "ffb55a",
+        "d6945a/104": "ff9c18"
+      }
+    },
+    "hyper_beam_cycle_2": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "dece00",
+        "314263/99": "b58400",
+        "18294a/100": "9c5a00",
+        "a56b42/101": "ffffd6",
+        "ffe7bd/102": "ffff94",
+        "ffc68c/103": "ffff52",
+        "d6945a/104": "ffff00"
+      }
+    },
+    "hyper_beam_cycle_3": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "73e739",
+        "314263/99": "5a9429",
+        "18294a/100": "526318",
+        "a56b42/101": "efffd6",
+        "ffe7bd/102": "ceff94",
+        "ffc68c/103": "adff52",
+        "d6945a/104": "84ff00"
+      }
+    },
+    "hyper_beam_cycle_4": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00ff73",
+        "314263/99": "00a54a",
+        "18294a/100": "006329",
+        "a56b42/101": "d6ffd6",
+        "ffe7bd/102": "94ff94",
+        "ffc68c/103": "52ff52",
+        "d6945a/104": "00ff00"
+      }
+    },
+    "hyper_beam_cycle_5": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00debd",
+        "314263/99": "009494",
+        "18294a/100": "00526b",
+        "a56b42/101": "a5efef",
+        "ffe7bd/102": "73e7bd",
+        "ffc68c/103": "42ce94",
+        "d6945a/104": "08c663"
+      }
+    },
+    "hyper_beam_cycle_6": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00b5ff",
+        "314263/99": "007bde",
+        "18294a/100": "0039ad",
+        "a56b42/101": "73deff",
+        "ffe7bd/102": "52c6e7",
+        "ffc68c/103": "299cce",
+        "d6945a/104": "108cbd"
+      }
+    },
+    "hyper_beam_cycle_7": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "845aff",
+        "314263/99": "5a42ce",
+        "18294a/100": "31218c",
+        "a56b42/101": "bdceff",
+        "ffe7bd/102": "ad9cf7",
+        "ffc68c/103": "946be7",
+        "d6945a/104": "734ace"
+      }
+    },
+    "hyper_beam_cycle_8": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "ff00ff",
+        "314263/99": "b500b5",
+        "18294a/100": "630063",
+        "a56b42/101": "ffb5ff",
+        "ffe7bd/102": "ff73ff",
+        "ffc68c/103": "ff31ff",
+        "d6945a/104": "d600d6"
+      }
+    },
+    "hyper_beam_cycle_9": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "ff42e7",
+        "314263/99": "de2194",
+        "18294a/100": "b50031",
+        "a56b42/101": "ffc6e7",
+        "ffe7bd/102": "ff8cce",
+        "ffc68c/103": "ff4ab5",
+        "d6945a/104": "ef1884"
+      }
+    },
+    "crystal_flash_body_0": {
+      "samus/body": {
+        "e7d610/97": "e7d610",
+        "dead10/98": "dead10",
+        "314263/99": "314263",
+        "18294a/100": "18294a",
+        "a56b42/101": "a56b42",
+        "ffe7bd/102": "ffe7bd",
+        "ffc68c/103": "ffc68c",
+        "d6945a/104": "d6945a",
+        "ffff8c/105": "ffff8c"
+      }
+    },
+    "crystal_flash_body_1": {
+      "samus/body": {
+        "e7d610/97": "ffef29",
+        "dead10/98": "f7c629",
+        "314263/99": "4a5a7b",
+        "18294a/100": "314263",
+        "a56b42/101": "bd845a",
+        "ffe7bd/102": "ffffd6",
+        "ffc68c/103": "ffdea5",
+        "d6945a/104": "efad73",
+        "ffff8c/105": "ffffa5"
+      }
+    },
+    "crystal_flash_body_2": {
+      "samus/body": {
+        "e7d610/97": "ffff4a",
+        "dead10/98": "ffe74a",
+        "314263/99": "6b7b9c",
+        "18294a/100": "526384",
+        "a56b42/101": "dea57b",
+        "ffe7bd/102": "fffff7",
+        "ffc68c/103": "ffffc6",
+        "d6945a/104": "ffce94",
+        "ffff8c/105": "ffffc6"
+      }
+    },
+    "crystal_flash_body_3": {
+      "samus/body": {
+        "e7d610/97": "ffff6b",
+        "dead10/98": "ffff6b",
+        "314263/99": "8c9cbd",
+        "18294a/100": "7384a5",
+        "a56b42/101": "ffc69c",
+        "ffe7bd/102": "ffffff",
+        "ffc68c/103": "ffffe7",
+        "d6945a/104": "ffefb5",
+        "ffff8c/105": "ffffe7"
+      }
+    },
+    "crystal_flash_body_4": {
+      "samus/body": {
+        "e7d610/97": "ffff4a",
+        "dead10/98": "ffe74a",
+        "314263/99": "6b7b9c",
+        "18294a/100": "526384",
+        "a56b42/101": "dea57b",
+        "ffe7bd/102": "fffff7",
+        "ffc68c/103": "ffffc6",
+        "d6945a/104": "ffce94",
+        "ffff8c/105": "ffffc6"
+      }
+    },
+    "crystal_flash_body_5": {
+      "samus/body": {
+        "e7d610/97": "ffef29",
+        "dead10/98": "f7c629",
+        "314263/99": "4a5a7b",
+        "18294a/100": "314263",
+        "a56b42/101": "bd845a",
+        "ffe7bd/102": "ffffd6",
+        "ffc68c/103": "ffdea5",
+        "d6945a/104": "efad73",
+        "ffff8c/105": "ffffa5"
+      }
+    },
+    "crystal_flash_body_6": {
+      "samus/body": {
+        "e7d610/97": "ffff4a",
+        "dead10/98": "ffe74a",
+        "314263/99": "6b7b9c",
+        "18294a/100": "526384",
+        "a56b42/101": "dea57b",
+        "ffe7bd/102": "fffff7",
+        "ffc68c/103": "ffffc6",
+        "d6945a/104": "ffce94",
+        "ffff8c/105": "ffffc6"
+      }
+    },
+    "crystal_flash_body_7": {
+      "samus/body": {
+        "e7d610/97": "ffff6b",
+        "dead10/98": "ffff6b",
+        "314263/99": "8c9cbd",
+        "18294a/100": "7384a5",
+        "a56b42/101": "ffc69c",
+        "ffe7bd/102": "ffffff",
+        "ffc68c/103": "ffffe7",
+        "d6945a/104": "ffefb5",
+        "ffff8c/105": "ffffe7"
+      }
+    },
+    "crystal_flash_body_8": {
+      "samus/body": {
+        "e7d610/97": "ffff4a",
+        "dead10/98": "ffe74a",
+        "314263/99": "6b7b9c",
+        "18294a/100": "526384",
+        "a56b42/101": "dea57b",
+        "ffe7bd/102": "fffff7",
+        "ffc68c/103": "ffffc6",
+        "d6945a/104": "ffce94",
+        "ffff8c/105": "ffffc6"
+      }
+    },
+    "crystal_flash_body_9": {
+      "samus/body": {
+        "e7d610/97": "ffef29",
+        "dead10/98": "f7c629",
+        "314263/99": "4a5a7b",
+        "18294a/100": "314263",
+        "a56b42/101": "bd845a",
+        "ffe7bd/102": "ffffd6",
+        "ffc68c/103": "ffdea5",
+        "d6945a/104": "efad73",
+        "ffff8c/105": "ffffa5"
+      }
+    },
+    "crystal_flash_bubble_0": {
+      "samus/body": {
+        "ffffff/106": "ffffff",
+        "fff7f7/107": "fff7f7",
+        "ffefef/108": "ffefef",
+        "ffdede/109": "ffdede",
+        "ffd6d6/110": "ffd6d6",
+        "ffcece/111": "ffcece"
+      }
+    },
+    "crystal_flash_bubble_1": {
+      "samus/body": {
+        "ffffff/106": "ffcece",
+        "fff7f7/107": "ffffff",
+        "ffefef/108": "fff7f7",
+        "ffdede/109": "ffefef",
+        "ffd6d6/110": "ffdede",
+        "ffcece/111": "ffd6d6"
+      }
+    },
+    "crystal_flash_bubble_2": {
+      "samus/body": {
+        "ffffff/106": "ffd6d6",
+        "fff7f7/107": "ffcece",
+        "ffefef/108": "ffffff",
+        "ffdede/109": "fff7f7",
+        "ffd6d6/110": "ffefef",
+        "ffcece/111": "ffdede"
+      }
+    },
+    "crystal_flash_bubble_3": {
+      "samus/body": {
+        "ffffff/106": "ffdede",
+        "fff7f7/107": "ffd6d6",
+        "ffefef/108": "ffcece",
+        "ffdede/109": "ffffff",
+        "ffd6d6/110": "fff7f7",
+        "ffcece/111": "ffefef"
+      }
+    },
+    "crystal_flash_bubble_4": {
+      "samus/body": {
+        "ffffff/106": "ffefef",
+        "fff7f7/107": "ffdede",
+        "ffefef/108": "ffd6d6",
+        "ffdede/109": "ffcece",
+        "ffd6d6/110": "ffffff",
+        "ffcece/111": "fff7f7"
+      }
+    },
+    "crystal_flash_bubble_5": {
+      "samus/body": {
+        "ffffff/106": "fff7f7",
+        "fff7f7/107": "ffefef",
+        "ffefef/108": "ffdede",
+        "ffdede/109": "ffd6d6",
+        "ffd6d6/110": "ffcece",
+        "ffcece/111": "ffffff"
+      }
+    },
+    "hyper_beam_suit_0": {
+      "samus/body": {
+        "dead10/65": "ff4242",
+        "e7d610/66": "ff4242",
+        "ffff8c/67": "ff5a5a",
+        "ff63f7/68": "ff6b6b",
+        "d6945a/69": "ff5252",
+        "ffc68c/70": "ff6363",
+        "427b84/71": "ff4242",
+        "6b9ca5/72": "ff4a4a",
+        "8cbdc6/73": "ff5a5a",
+        "084273/74": "ef2929",
+        "105294/75": "f73131",
+        "0863b5/76": "f73131",
+        "188cd6/77": "ff3939",
+        "29a5ef/78": "ff4242",
+        "4ac6ff/79": "ff5a5a"
+      }
+    },
+    "hyper_beam_suit_1": {
+      "samus/body": {
+        "dead10/65": "ff8c31",
+        "e7d610/66": "ff8c31",
+        "ffff8c/67": "ffa54a",
+        "ff63f7/68": "ffb55a",
+        "d6945a/69": "ff9c42",
+        "ffc68c/70": "ffad52",
+        "427b84/71": "ff8c31",
+        "6b9ca5/72": "ff9439",
+        "8cbdc6/73": "ffa54a",
+        "084273/74": "ef7318",
+        "105294/75": "f77b21",
+        "0863b5/76": "f77b21",
+        "188cd6/77": "ff8429",
+        "29a5ef/78": "ff8c31",
+        "4ac6ff/79": "ffa54a"
+      }
+    },
+    "hyper_beam_suit_2": {
+      "samus/body": {
+        "dead10/65": "ffff21",
+        "e7d610/66": "ffff21",
+        "ffff8c/67": "ffff39",
+        "ff63f7/68": "ffff4a",
+        "d6945a/69": "ffff31",
+        "ffc68c/70": "ffff42",
+        "427b84/71": "ffff21",
+        "6b9ca5/72": "ffff29",
+        "8cbdc6/73": "ffff39",
+        "084273/74": "efef08",
+        "105294/75": "f7f710",
+        "0863b5/76": "f7f710",
+        "188cd6/77": "ffff18",
+        "29a5ef/78": "ffff21",
+        "4ac6ff/79": "ffff39"
+      }
+    },
+    "hyper_beam_suit_3": {
+      "samus/body": {
+        "dead10/65": "7bff21",
+        "e7d610/66": "7bff21",
+        "ffff8c/67": "94ff39",
+        "ff63f7/68": "a5ff4a",
+        "d6945a/69": "8cff31",
+        "ffc68c/70": "9cff42",
+        "427b84/71": "7bff21",
+        "6b9ca5/72": "84ff29",
+        "8cbdc6/73": "94ff39",
+        "084273/74": "63ef08",
+        "105294/75": "6bf710",
+        "0863b5/76": "6bf710",
+        "188cd6/77": "73ff18",
+        "29a5ef/78": "7bff21",
+        "4ac6ff/79": "94ff39"
+      }
+    },
+    "hyper_beam_suit_4": {
+      "samus/body": {
+        "dead10/65": "21ff21",
+        "e7d610/66": "21ff21",
+        "ffff8c/67": "39ff39",
+        "ff63f7/68": "4aff4a",
+        "d6945a/69": "31ff31",
+        "ffc68c/70": "42ff42",
+        "427b84/71": "21ff21",
+        "6b9ca5/72": "29ff29",
+        "8cbdc6/73": "39ff39",
+        "084273/74": "08ef08",
+        "105294/75": "10f710",
+        "0863b5/76": "10f710",
+        "188cd6/77": "18ff18",
+        "29a5ef/78": "21ff21",
+        "4ac6ff/79": "39ff39"
+      }
+    },
+    "hyper_beam_suit_5": {
+      "samus/body": {
+        "dead10/65": "29a563",
+        "e7d610/66": "29a563",
+        "ffff8c/67": "42bd7b",
+        "ff63f7/68": "52ce8c",
+        "d6945a/69": "39bd73",
+        "ffc68c/70": "4ac684",
+        "427b84/71": "29ad63",
+        "6b9ca5/72": "31b56b",
+        "8cbdc6/73": "42bd7b",
+        "084273/74": "10944a",
+        "105294/75": "189452",
+        "0863b5/76": "189c52",
+        "188cd6/77": "21a55a",
+        "29a5ef/78": "29ad63",
+        "4ac6ff/79": "42c67b"
+      }
+    },
+    "hyper_beam_suit_6": {
+      "samus/body": {
+        "dead10/65": "2984a5",
+        "e7d610/66": "2984a5",
+        "ffff8c/67": "429cbd",
+        "ff63f7/68": "52adce",
+        "d6945a/69": "3994b5",
+        "ffc68c/70": "4aa5c6",
+        "427b84/71": "2984a5",
+        "6b9ca5/72": "318cad",
+        "8cbdc6/73": "429cbd",
+        "084273/74": "106b8c",
+        "105294/75": "187394",
+        "0863b5/76": "187394",
+        "188cd6/77": "217b9c",
+        "29a5ef/78": "2984a5",
+        "4ac6ff/79": "429cbd"
+      }
+    },
+    "hyper_beam_suit_7": {
+      "samus/body": {
+        "dead10/65": "7352b5",
+        "e7d610/66": "7352b5",
+        "ffff8c/67": "8c6bce",
+        "ff63f7/68": "9c7bde",
+        "d6945a/69": "8463c6",
+        "ffc68c/70": "9473d6",
+        "427b84/71": "7352b5",
+        "6b9ca5/72": "7b5abd",
+        "8cbdc6/73": "8c6bce",
+        "084273/74": "5a399c",
+        "105294/75": "6342a5",
+        "0863b5/76": "6342a5",
+        "188cd6/77": "6b4aad",
+        "29a5ef/78": "7352b5",
+        "4ac6ff/79": "8c6bce"
+      }
+    },
+    "hyper_beam_suit_8": {
+      "samus/body": {
+        "dead10/65": "b521b5",
+        "e7d610/66": "b521b5",
+        "ffff8c/67": "ce39ce",
+        "ff63f7/68": "de4ade",
+        "d6945a/69": "c631c6",
+        "ffc68c/70": "d642d6",
+        "427b84/71": "b521b5",
+        "6b9ca5/72": "bd29bd",
+        "8cbdc6/73": "ce39ce",
+        "084273/74": "9c089c",
+        "105294/75": "a510a5",
+        "0863b5/76": "a510a5",
+        "188cd6/77": "ad18ad",
+        "29a5ef/78": "b521b5",
+        "4ac6ff/79": "ce39ce"
+      }
+    },
+    "hyper_beam_suit_9": {
+      "samus/body": {
+        "dead10/65": "ce317b",
+        "e7d610/66": "ce317b",
+        "ffff8c/67": "e74a94",
+        "ff63f7/68": "f75aa5",
+        "d6945a/69": "de428c",
+        "ffc68c/70": "ef529c",
+        "427b84/71": "ce317b",
+        "6b9ca5/72": "d63984",
+        "8cbdc6/73": "e74a94",
+        "084273/74": "b51863",
+        "105294/75": "bd216b",
+        "0863b5/76": "bd216b",
+        "188cd6/77": "c62973",
+        "29a5ef/78": "ce317b",
+        "4ac6ff/79": "e74a94"
+      }
+    },
+    "visor_cycle_0": {
+      "samus/body": {
+        "ff63f7/68": "ff63f7"
+      }
+    },
+    "visor_cycle_1": {
+      "samus/body": {
+        "ff63f7/68": "de52ce"
+      }
+    },
+    "visor_cycle_2": {
+      "samus/body": {
+        "ff63f7/68": "b542ad"
+      }
+    },
+    "charge_charged_beam_power_0": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "charge_charged_beam_power_1": {
+      "samus/body": {
+        "dead10/65": "debd29",
+        "e7d610/66": "e7de31",
+        "ffff8c/67": "ffff9c",
+        "ff63f7/68": "ff7bf7",
+        "d6945a/69": "d6a573",
+        "ffc68c/70": "ffc694",
+        "427b84/71": "5a8c94",
+        "6b9ca5/72": "84adad",
+        "8cbdc6/73": "9cc6ce",
+        "084273/74": "295a84",
+        "105294/75": "296b9c",
+        "0863b5/76": "217bbd",
+        "188cd6/77": "3994d6",
+        "29a5ef/78": "42adef",
+        "4ac6ff/79": "63ceff"
+      }
+    },
+    "charge_charged_beam_power_2": {
+      "samus/body": {
+        "dead10/65": "e7c64a",
+        "e7d610/66": "efe74a",
+        "ffff8c/67": "ffffad",
+        "ff63f7/68": "ff8cf7",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "427394",
+        "105294/75": "4a84ad",
+        "0863b5/76": "428cc6",
+        "188cd6/77": "52a5de",
+        "29a5ef/78": "5abdef",
+        "4ac6ff/79": "7bd6ff"
+      }
+    },
+    "charge_charged_beam_power_3": {
+      "samus/body": {
+        "dead10/65": "efce6b",
+        "e7d610/66": "efe76b",
+        "ffff8c/67": "ffffbd",
+        "ff63f7/68": "ffa5f7",
+        "d6945a/69": "e7bd9c",
+        "ffc68c/70": "ffd6b5",
+        "427b84/71": "8cadb5",
+        "6b9ca5/72": "a5c6c6",
+        "8cbdc6/73": "bdd6de",
+        "084273/74": "638ca5",
+        "105294/75": "6b94bd",
+        "0863b5/76": "639cce",
+        "188cd6/77": "73b5e7",
+        "29a5ef/78": "7bc6f7",
+        "4ac6ff/79": "8cdeff"
+      }
+    },
+    "charge_charged_beam_power_4": {
+      "samus/body": {
+        "dead10/65": "e7c64a",
+        "e7d610/66": "efe74a",
+        "ffff8c/67": "ffffad",
+        "ff63f7/68": "ff8cf7",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "427394",
+        "105294/75": "4a84ad",
+        "0863b5/76": "428cc6",
+        "188cd6/77": "52a5de",
+        "29a5ef/78": "5abdef",
+        "4ac6ff/79": "7bd6ff"
+      }
+    },
+    "charge_charged_beam_power_5": {
+      "samus/body": {
+        "dead10/65": "debd29",
+        "e7d610/66": "e7de31",
+        "ffff8c/67": "ffff9c",
+        "ff63f7/68": "ff7bf7",
+        "d6945a/69": "d6a573",
+        "ffc68c/70": "ffc694",
+        "427b84/71": "5a8c94",
+        "6b9ca5/72": "84adad",
+        "8cbdc6/73": "9cc6ce",
+        "084273/74": "295a84",
+        "105294/75": "296b9c",
+        "0863b5/76": "217bbd",
+        "188cd6/77": "3994d6",
+        "29a5ef/78": "42adef",
+        "4ac6ff/79": "63ceff"
+      }
+    },
+    "charge_pseudo_screw_power_0": {
+      "samus/body": {
+        "dead10/65": "ffff52",
+        "e7d610/66": "ffff52",
+        "ffff8c/67": "ffffce",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "bdf7b5",
+        "105294/75": "c6ffd6",
+        "0863b5/76": "bdfff7",
+        "188cd6/77": "ceffff",
+        "29a5ef/78": "deffff",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "charge_pseudo_screw_power_1": {
+      "samus/body": {
+        "dead10/65": "ffff52",
+        "e7d610/66": "ffff52",
+        "ffff8c/67": "ffffce",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "bdf7b5",
+        "105294/75": "c6ffd6",
+        "0863b5/76": "bdfff7",
+        "188cd6/77": "ceffff",
+        "29a5ef/78": "deffff",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "charge_pseudo_screw_power_2": {
+      "samus/body": {
+        "dead10/65": "ffff52",
+        "e7d610/66": "ffff52",
+        "ffff8c/67": "ffffce",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "bdf7b5",
+        "105294/75": "c6ffd6",
+        "0863b5/76": "bdfff7",
+        "188cd6/77": "ceffff",
+        "29a5ef/78": "deffff",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "charge_pseudo_screw_power_3": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "charge_pseudo_screw_power_4": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "charge_pseudo_screw_power_5": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "stored_shine_power_0": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "stored_shine_power_1": {
+      "samus/body": {
+        "dead10/65": "e7c64a",
+        "e7d610/66": "efe74a",
+        "ffff8c/67": "ffffad",
+        "ff63f7/68": "ff8cf7",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "427394",
+        "105294/75": "4a84ad",
+        "0863b5/76": "428cc6",
+        "188cd6/77": "52a5de",
+        "29a5ef/78": "5abdef",
+        "4ac6ff/79": "7bd6ff"
+      }
+    },
+    "stored_shine_power_2": {
+      "samus/body": {
+        "dead10/65": "efd68c",
+        "e7d610/66": "f7ef8c",
+        "ffff8c/67": "ffffc6",
+        "ff63f7/68": "ffb5ff",
+        "d6945a/69": "e7cead",
+        "ffc68c/70": "ffdec6",
+        "427b84/71": "a5bdc6",
+        "6b9ca5/72": "b5ced6",
+        "8cbdc6/73": "c6dee7",
+        "084273/74": "84a5bd",
+        "105294/75": "84adc6",
+        "0863b5/76": "84b5de",
+        "188cd6/77": "8cc6e7",
+        "29a5ef/78": "94d6f7",
+        "4ac6ff/79": "a5e7ff"
+      }
+    },
+    "stored_shine_power_3": {
+      "samus/body": {
+        "dead10/65": "f7efc6",
+        "e7d610/66": "fff7c6",
+        "ffff8c/67": "ffffe7",
+        "ff63f7/68": "ffdeff",
+        "d6945a/69": "f7e7d6",
+        "ffc68c/70": "ffefe7",
+        "427b84/71": "cedede",
+        "6b9ca5/72": "dee7ef",
+        "8cbdc6/73": "e7efef",
+        "084273/74": "c6d6de",
+        "105294/75": "c6d6e7",
+        "0863b5/76": "c6deef",
+        "188cd6/77": "c6e7f7",
+        "29a5ef/78": "cee7ff",
+        "4ac6ff/79": "d6f7ff"
+      }
+    },
+    "active_shinespark_power_0": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "active_shinespark_power_1": {
+      "samus/body": {
+        "dead10/65": "ffef31",
+        "e7d610/66": "ffff31",
+        "ffff8c/67": "ffffad",
+        "ff63f7/68": "ffa5ff",
+        "d6945a/69": "ffd67b",
+        "ffc68c/70": "ffffad",
+        "427b84/71": "84bda5",
+        "6b9ca5/72": "addec6",
+        "8cbdc6/73": "ceffe7",
+        "084273/74": "4a8494",
+        "105294/75": "5294b5",
+        "0863b5/76": "4aa5d6",
+        "188cd6/77": "5acef7",
+        "29a5ef/78": "6be7ff",
+        "4ac6ff/79": "8cffff"
+      }
+    },
+    "active_shinespark_power_2": {
+      "samus/body": {
+        "dead10/65": "ffff10",
+        "e7d610/66": "ffff10",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ffcef7",
+        "d6945a/69": "ffff5a",
+        "ffc68c/70": "ffff8c",
+        "427b84/71": "ade784",
+        "6b9ca5/72": "d6ffa5",
+        "8cbdc6/73": "f7ffc6",
+        "084273/74": "73ad73",
+        "105294/75": "7bbd94",
+        "0863b5/76": "73ceb5",
+        "188cd6/77": "84f7d6",
+        "29a5ef/78": "94ffef",
+        "4ac6ff/79": "b5ffff"
+      }
+    },
+    "active_shinespark_power_3": {
+      "samus/body": {
+        "dead10/65": "ffff52",
+        "e7d610/66": "ffff52",
+        "ffff8c/67": "ffffce",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "bdf7b5",
+        "105294/75": "c6ffd6",
+        "0863b5/76": "bdfff7",
+        "188cd6/77": "ceffff",
+        "29a5ef/78": "deffff",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "screw_attack_power_0": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "screw_attack_power_1": {
+      "samus/body": {
+        "dead10/65": "deef10",
+        "e7d610/66": "e7ff10",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ffa5f7",
+        "d6945a/69": "d6d65a",
+        "ffc68c/70": "ffff8c",
+        "427b84/71": "42bd84",
+        "6b9ca5/72": "6bdea5",
+        "8cbdc6/73": "8cffc6",
+        "084273/74": "088473",
+        "105294/75": "109494",
+        "0863b5/76": "08a5b5",
+        "188cd6/77": "18ced6",
+        "29a5ef/78": "29e7ef",
+        "4ac6ff/79": "4affff"
+      }
+    },
+    "screw_attack_power_2": {
+      "samus/body": {
+        "dead10/65": "deff10",
+        "e7d610/66": "e7ff10",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ffe7f7",
+        "d6945a/69": "d6ff5a",
+        "ffc68c/70": "ffff8c",
+        "427b84/71": "42ff84",
+        "6b9ca5/72": "6bffa5",
+        "8cbdc6/73": "8cffc6",
+        "084273/74": "08c673",
+        "105294/75": "10d694",
+        "0863b5/76": "08e7b5",
+        "188cd6/77": "18ffd6",
+        "29a5ef/78": "29ffef",
+        "4ac6ff/79": "4affff"
+      }
+    },
+    "screw_attack_power_3": {
+      "samus/body": {
+        "dead10/65": "deff39",
+        "e7d610/66": "e7ff39",
+        "ffff8c/67": "ffffb5",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "d6ff84",
+        "ffc68c/70": "ffffb5",
+        "427b84/71": "42ffad",
+        "6b9ca5/72": "6bffce",
+        "8cbdc6/73": "8cffef",
+        "084273/74": "08ff9c",
+        "105294/75": "10ffbd",
+        "0863b5/76": "08ffde",
+        "188cd6/77": "18ffff",
+        "29a5ef/78": "29ffff",
+        "4ac6ff/79": "4affff"
+      }
+    },
+    "charge_charged_beam_varia_0": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "charge_charged_beam_varia_1": {
+      "samus/body": {
+        "dead10/65": "b54a4a",
+        "e7d610/66": "de5a39",
+        "ffff8c/67": "ff8c6b",
+        "ff63f7/68": "ff7bf7",
+        "d6945a/69": "d6a573",
+        "ffc68c/70": "ffc694",
+        "427b84/71": "5a8c94",
+        "6b9ca5/72": "84adad",
+        "8cbdc6/73": "9cc6ce",
+        "084273/74": "313142",
+        "105294/75": "424252",
+        "0863b5/76": "4a5263",
+        "188cd6/77": "5a6373",
+        "29a5ef/78": "6b7384",
+        "4ac6ff/79": "949cad"
+      }
+    },
+    "charge_charged_beam_varia_2": {
+      "samus/body": {
+        "dead10/65": "bd6363",
+        "e7d610/66": "e77352",
+        "ffff8c/67": "ff9c84",
+        "ff63f7/68": "ff8cf7",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "52525a",
+        "105294/75": "5a636b",
+        "0863b5/76": "636b73",
+        "188cd6/77": "737b8c",
+        "29a5ef/78": "848494",
+        "4ac6ff/79": "a5adb5"
+      }
+    },
+    "charge_charged_beam_varia_3": {
+      "samus/body": {
+        "dead10/65": "c6847b",
+        "e7d610/66": "e78c73",
+        "ffff8c/67": "ffad9c",
+        "ff63f7/68": "ffa5f7",
+        "d6945a/69": "e7bd9c",
+        "ffc68c/70": "ffd6b5",
+        "427b84/71": "8cadb5",
+        "6b9ca5/72": "a5c6c6",
+        "8cbdc6/73": "bdd6de",
+        "084273/74": "6b6b7b",
+        "105294/75": "7b7b84",
+        "0863b5/76": "7b848c",
+        "188cd6/77": "8c949c",
+        "29a5ef/78": "949ca5",
+        "4ac6ff/79": "b5bdc6"
+      }
+    },
+    "charge_charged_beam_varia_4": {
+      "samus/body": {
+        "dead10/65": "bd6363",
+        "e7d610/66": "e77352",
+        "ffff8c/67": "ff9c84",
+        "ff63f7/68": "ff8cf7",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "52525a",
+        "105294/75": "5a636b",
+        "0863b5/76": "636b73",
+        "188cd6/77": "737b8c",
+        "29a5ef/78": "848494",
+        "4ac6ff/79": "a5adb5"
+      }
+    },
+    "charge_charged_beam_varia_5": {
+      "samus/body": {
+        "dead10/65": "b54a4a",
+        "e7d610/66": "de5a39",
+        "ffff8c/67": "ff8c6b",
+        "ff63f7/68": "ff7bf7",
+        "d6945a/69": "d6a573",
+        "ffc68c/70": "ffc694",
+        "427b84/71": "5a8c94",
+        "6b9ca5/72": "84adad",
+        "8cbdc6/73": "9cc6ce",
+        "084273/74": "313142",
+        "105294/75": "424252",
+        "0863b5/76": "4a5263",
+        "188cd6/77": "5a6373",
+        "29a5ef/78": "6b7384",
+        "4ac6ff/79": "949cad"
+      }
+    },
+    "charge_pseudo_screw_varia_0": {
+      "samus/body": {
+        "dead10/65": "ffe76b",
+        "e7d610/66": "fff75a",
+        "ffff8c/67": "ffff9c",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "c6ce6b",
+        "105294/75": "dede7b",
+        "0863b5/76": "e7e78c",
+        "188cd6/77": "ffffa5",
+        "29a5ef/78": "ffffb5",
+        "4ac6ff/79": "ffffde"
+      }
+    },
+    "charge_pseudo_screw_varia_1": {
+      "samus/body": {
+        "dead10/65": "ffe76b",
+        "e7d610/66": "fff75a",
+        "ffff8c/67": "ffff9c",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "c6ce6b",
+        "105294/75": "dede7b",
+        "0863b5/76": "e7e78c",
+        "188cd6/77": "ffffa5",
+        "29a5ef/78": "ffffb5",
+        "4ac6ff/79": "ffffde"
+      }
+    },
+    "charge_pseudo_screw_varia_2": {
+      "samus/body": {
+        "dead10/65": "ffe76b",
+        "e7d610/66": "fff75a",
+        "ffff8c/67": "ffff9c",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "c6ce6b",
+        "105294/75": "dede7b",
+        "0863b5/76": "e7e78c",
+        "188cd6/77": "ffffa5",
+        "29a5ef/78": "ffffb5",
+        "4ac6ff/79": "ffffde"
+      }
+    },
+    "charge_pseudo_screw_varia_3": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "charge_pseudo_screw_varia_4": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "charge_pseudo_screw_varia_5": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "stored_shine_varia_0": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "stored_shine_varia_1": {
+      "samus/body": {
+        "dead10/65": "bd6363",
+        "e7d610/66": "e77352",
+        "ffff8c/67": "ff9c84",
+        "ff63f7/68": "ff8cf7",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "52525a",
+        "105294/75": "5a636b",
+        "0863b5/76": "636b73",
+        "188cd6/77": "737b8c",
+        "29a5ef/78": "848494",
+        "4ac6ff/79": "a5adb5"
+      }
+    },
+    "stored_shine_varia_2": {
+      "samus/body": {
+        "dead10/65": "d69c94",
+        "e7d610/66": "efa58c",
+        "ffff8c/67": "ffbdad",
+        "ff63f7/68": "ffb5ff",
+        "d6945a/69": "e7cead",
+        "ffc68c/70": "ffdec6",
+        "427b84/71": "a5bdc6",
+        "6b9ca5/72": "b5ced6",
+        "8cbdc6/73": "c6dee7",
+        "084273/74": "8c8c94",
+        "105294/75": "94949c",
+        "0863b5/76": "9c9ca5",
+        "188cd6/77": "a5a5b5",
+        "29a5ef/78": "adadbd",
+        "4ac6ff/79": "c6c6ce"
+      }
+    },
+    "stored_shine_varia_3": {
+      "samus/body": {
+        "dead10/65": "efcece",
+        "e7d610/66": "f7d6c6",
+        "ffff8c/67": "ffded6",
+        "ff63f7/68": "ffdeff",
+        "d6945a/69": "f7e7d6",
+        "ffc68c/70": "ffefe7",
+        "427b84/71": "cedede",
+        "6b9ca5/72": "dee7ef",
+        "8cbdc6/73": "e7efef",
+        "084273/74": "c6c6ce",
+        "105294/75": "cecece",
+        "0863b5/76": "ceced6",
+        "188cd6/77": "d6d6d6",
+        "29a5ef/78": "d6d6de",
+        "4ac6ff/79": "e7e7e7"
+      }
+    },
+    "active_shinespark_varia_0": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "active_shinespark_varia_1": {
+      "samus/body": {
+        "dead10/65": "e7734a",
+        "e7d610/66": "ff8439",
+        "ffff8c/67": "ffbd7b",
+        "ff63f7/68": "ffa5ff",
+        "d6945a/69": "ffd67b",
+        "ffc68c/70": "ffffad",
+        "427b84/71": "84bda5",
+        "6b9ca5/72": "addec6",
+        "8cbdc6/73": "ceffe7",
+        "084273/74": "525a4a",
+        "105294/75": "6b6b5a",
+        "0863b5/76": "73736b",
+        "188cd6/77": "8c8c84",
+        "29a5ef/78": "949c94",
+        "4ac6ff/79": "cecebd"
+      }
+    },
+    "active_shinespark_varia_2": {
+      "samus/body": {
+        "dead10/65": "ff9c29",
+        "e7d610/66": "ffad18",
+        "ffff8c/67": "ffe75a",
+        "ff63f7/68": "ffcef7",
+        "d6945a/69": "ffff5a",
+        "ffc68c/70": "ffff8c",
+        "427b84/71": "ade784",
+        "6b9ca5/72": "d6ffa5",
+        "8cbdc6/73": "f7ffc6",
+        "084273/74": "7b8429",
+        "105294/75": "949439",
+        "0863b5/76": "9c9c4a",
+        "188cd6/77": "b5b563",
+        "29a5ef/78": "bdc673",
+        "4ac6ff/79": "f7f79c"
+      }
+    },
+    "active_shinespark_varia_3": {
+      "samus/body": {
+        "dead10/65": "ffe76b",
+        "e7d610/66": "fff75a",
+        "ffff8c/67": "ffff9c",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "c6ce6b",
+        "105294/75": "dede7b",
+        "0863b5/76": "e7e78c",
+        "188cd6/77": "ffffa5",
+        "29a5ef/78": "ffffb5",
+        "4ac6ff/79": "ffffde"
+      }
+    },
+    "screw_attack_varia_0": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "screw_attack_varia_1": {
+      "samus/body": {
+        "dead10/65": "a57329",
+        "e7d610/66": "de8418",
+        "ffff8c/67": "ffbd5a",
+        "ff63f7/68": "ffa5f7",
+        "d6945a/69": "d6d65a",
+        "ffc68c/70": "ffff8c",
+        "427b84/71": "42bd84",
+        "6b9ca5/72": "6bdea5",
+        "8cbdc6/73": "8cffc6",
+        "084273/74": "105a29",
+        "105294/75": "296b39",
+        "0863b5/76": "31734a",
+        "188cd6/77": "4a8c63",
+        "29a5ef/78": "529c73",
+        "4ac6ff/79": "8cce9c"
+      }
+    },
+    "screw_attack_varia_2": {
+      "samus/body": {
+        "dead10/65": "a5b529",
+        "e7d610/66": "dec618",
+        "ffff8c/67": "ffff5a",
+        "ff63f7/68": "ffe7f7",
+        "d6945a/69": "d6ff5a",
+        "ffc68c/70": "ffff8c",
+        "427b84/71": "42ff84",
+        "6b9ca5/72": "6bffa5",
+        "8cbdc6/73": "8cffc6",
+        "084273/74": "109c29",
+        "105294/75": "29ad39",
+        "0863b5/76": "31b54a",
+        "188cd6/77": "4ace63",
+        "29a5ef/78": "52de73",
+        "4ac6ff/79": "8cff9c"
+      }
+    },
+    "screw_attack_varia_3": {
+      "samus/body": {
+        "dead10/65": "a5f752",
+        "e7d610/66": "deff42",
+        "ffff8c/67": "ffff84",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "d6ff84",
+        "ffc68c/70": "ffffb5",
+        "427b84/71": "42ffad",
+        "6b9ca5/72": "6bffce",
+        "8cbdc6/73": "8cffef",
+        "084273/74": "10de52",
+        "105294/75": "29ef63",
+        "0863b5/76": "31f773",
+        "188cd6/77": "4aff8c",
+        "29a5ef/78": "52ff9c",
+        "4ac6ff/79": "8cffc6"
+      }
+    },
+    "charge_charged_beam_gravity_0": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "charge_charged_beam_gravity_1": {
+      "samus/body": {
+        "dead10/65": "39a54a",
+        "e7d610/66": "21bd52",
+        "ffff8c/67": "84de9c",
+        "ff63f7/68": "6be773",
+        "d6945a/69": "d6a573",
+        "ffc68c/70": "ffc694",
+        "427b84/71": "5a8c94",
+        "6b9ca5/72": "84adad",
+        "8cbdc6/73": "9cc6ce",
+        "084273/74": "73214a",
+        "105294/75": "8c2152",
+        "0863b5/76": "b5217b",
+        "188cd6/77": "ce2994",
+        "29a5ef/78": "de31bd",
+        "4ac6ff/79": "f79ce7"
+      }
+    },
+    "charge_charged_beam_gravity_2": {
+      "samus/body": {
+        "dead10/65": "5ab563",
+        "e7d610/66": "42c66b",
+        "ffff8c/67": "9ce7ad",
+        "ff63f7/68": "7be784",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "844263",
+        "105294/75": "9c426b",
+        "0863b5/76": "bd428c",
+        "188cd6/77": "d64aa5",
+        "29a5ef/78": "e74ac6",
+        "4ac6ff/79": "f7a5e7"
+      }
+    },
+    "charge_charged_beam_gravity_3": {
+      "samus/body": {
+        "dead10/65": "73bd7b",
+        "e7d610/66": "63ce84",
+        "ffff8c/67": "ade7bd",
+        "ff63f7/68": "94ef9c",
+        "d6945a/69": "e7bd9c",
+        "ffc68c/70": "ffd6b5",
+        "427b84/71": "8cadb5",
+        "6b9ca5/72": "a5c6c6",
+        "8cbdc6/73": "bdd6de",
+        "084273/74": "9c637b",
+        "105294/75": "ad6384",
+        "0863b5/76": "ce639c",
+        "188cd6/77": "de6bb5",
+        "29a5ef/78": "e76bce",
+        "4ac6ff/79": "f7b5ef"
+      }
+    },
+    "charge_charged_beam_gravity_4": {
+      "samus/body": {
+        "dead10/65": "5ab563",
+        "e7d610/66": "42c66b",
+        "ffff8c/67": "9ce7ad",
+        "ff63f7/68": "7be784",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "844263",
+        "105294/75": "9c426b",
+        "0863b5/76": "bd428c",
+        "188cd6/77": "d64aa5",
+        "29a5ef/78": "e74ac6",
+        "4ac6ff/79": "f7a5e7"
+      }
+    },
+    "charge_charged_beam_gravity_5": {
+      "samus/body": {
+        "dead10/65": "39a54a",
+        "e7d610/66": "21bd52",
+        "ffff8c/67": "84de9c",
+        "ff63f7/68": "6be773",
+        "d6945a/69": "d6a573",
+        "ffc68c/70": "ffc694",
+        "427b84/71": "5a8c94",
+        "6b9ca5/72": "84adad",
+        "8cbdc6/73": "9cc6ce",
+        "084273/74": "73214a",
+        "105294/75": "8c2152",
+        "0863b5/76": "b5217b",
+        "188cd6/77": "ce2994",
+        "29a5ef/78": "de31bd",
+        "4ac6ff/79": "f79ce7"
+      }
+    },
+    "charge_pseudo_screw_gravity_0": {
+      "samus/body": {
+        "dead10/65": "d6ff73",
+        "e7d610/66": "bdff7b",
+        "ffff8c/67": "ffffd6",
+        "ff63f7/68": "ffffa5",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "ffb573",
+        "105294/75": "ffb57b",
+        "0863b5/76": "ffb5a5",
+        "188cd6/77": "ffc6c6",
+        "29a5ef/78": "ffc6ef",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "charge_pseudo_screw_gravity_1": {
+      "samus/body": {
+        "dead10/65": "d6ff73",
+        "e7d610/66": "bdff7b",
+        "ffff8c/67": "ffffd6",
+        "ff63f7/68": "ffffa5",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "ffb573",
+        "105294/75": "ffb57b",
+        "0863b5/76": "ffb5a5",
+        "188cd6/77": "ffc6c6",
+        "29a5ef/78": "ffc6ef",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "charge_pseudo_screw_gravity_2": {
+      "samus/body": {
+        "dead10/65": "d6ff73",
+        "e7d610/66": "bdff7b",
+        "ffff8c/67": "ffffd6",
+        "ff63f7/68": "ffffa5",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "ffb573",
+        "105294/75": "ffb57b",
+        "0863b5/76": "ffb5a5",
+        "188cd6/77": "ffc6c6",
+        "29a5ef/78": "ffc6ef",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "charge_pseudo_screw_gravity_3": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "charge_pseudo_screw_gravity_4": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "charge_pseudo_screw_gravity_5": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "stored_shine_gravity_0": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "stored_shine_gravity_1": {
+      "samus/body": {
+        "dead10/65": "5ab563",
+        "e7d610/66": "42c66b",
+        "ffff8c/67": "9ce7ad",
+        "ff63f7/68": "7be784",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "844263",
+        "105294/75": "9c426b",
+        "0863b5/76": "bd428c",
+        "188cd6/77": "d64aa5",
+        "29a5ef/78": "e74ac6",
+        "4ac6ff/79": "f7a5e7"
+      }
+    },
+    "stored_shine_gravity_2": {
+      "samus/body": {
+        "dead10/65": "94ce9c",
+        "e7d610/66": "84de9c",
+        "ffff8c/67": "bdefce",
+        "ff63f7/68": "adefad",
+        "d6945a/69": "e7cead",
+        "ffc68c/70": "ffdec6",
+        "427b84/71": "a5bdc6",
+        "6b9ca5/72": "b5ced6",
+        "8cbdc6/73": "c6dee7",
+        "084273/74": "ad849c",
+        "105294/75": "bd849c",
+        "0863b5/76": "d684b5",
+        "188cd6/77": "e784c6",
+        "29a5ef/78": "ef8cd6",
+        "4ac6ff/79": "ffc6ef"
+      }
+    },
+    "stored_shine_gravity_3": {
+      "samus/body": {
+        "dead10/65": "cee7ce",
+        "e7d610/66": "c6efce",
+        "ffff8c/67": "def7e7",
+        "ff63f7/68": "d6f7d6",
+        "d6945a/69": "f7e7d6",
+        "ffc68c/70": "ffefe7",
+        "427b84/71": "cedede",
+        "6b9ca5/72": "dee7ef",
+        "8cbdc6/73": "e7efef",
+        "084273/74": "d6bdce",
+        "105294/75": "dec6ce",
+        "0863b5/76": "efc6de",
+        "188cd6/77": "efc6e7",
+        "29a5ef/78": "f7c6ef",
+        "4ac6ff/79": "ffe7f7"
+      }
+    },
+    "active_shinespark_gravity_0": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "active_shinespark_gravity_1": {
+      "samus/body": {
+        "dead10/65": "63d652",
+        "e7d610/66": "4af75a",
+        "ffff8c/67": "b5ffb5",
+        "ff63f7/68": "94ff84",
+        "d6945a/69": "ffd67b",
+        "ffc68c/70": "ffffad",
+        "427b84/71": "84bda5",
+        "6b9ca5/72": "addec6",
+        "8cbdc6/73": "ceffe7",
+        "084273/74": "9c4252",
+        "105294/75": "bd425a",
+        "0863b5/76": "e74284",
+        "188cd6/77": "ff52a5",
+        "29a5ef/78": "ff52ce",
+        "4ac6ff/79": "ffceff"
+      }
+    },
+    "active_shinespark_gravity_2": {
+      "samus/body": {
+        "dead10/65": "8cff31",
+        "e7d610/66": "73ff39",
+        "ffff8c/67": "deff94",
+        "ff63f7/68": "bdff63",
+        "d6945a/69": "ffff5a",
+        "ffc68c/70": "ffff8c",
+        "427b84/71": "ade784",
+        "6b9ca5/72": "d6ffa5",
+        "8cbdc6/73": "f7ffc6",
+        "084273/74": "c66b31",
+        "105294/75": "e76b39",
+        "0863b5/76": "ff6b63",
+        "188cd6/77": "ff7b84",
+        "29a5ef/78": "ff7bad",
+        "4ac6ff/79": "fff7e7"
+      }
+    },
+    "active_shinespark_gravity_3": {
+      "samus/body": {
+        "dead10/65": "d6ff73",
+        "e7d610/66": "bdff7b",
+        "ffff8c/67": "ffffd6",
+        "ff63f7/68": "ffffa5",
+        "d6945a/69": "ffff9c",
+        "ffc68c/70": "ffffce",
+        "427b84/71": "f7ffc6",
+        "6b9ca5/72": "ffffe7",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "ffb573",
+        "105294/75": "ffb57b",
+        "0863b5/76": "ffb5a5",
+        "188cd6/77": "ffc6c6",
+        "29a5ef/78": "ffc6ef",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "screw_attack_gravity_0": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "screw_attack_gravity_1": {
+      "samus/body": {
+        "dead10/65": "21d631",
+        "e7d610/66": "08f739",
+        "ffff8c/67": "73ff94",
+        "ff63f7/68": "52ff63",
+        "d6945a/69": "d6d65a",
+        "ffc68c/70": "ffff8c",
+        "427b84/71": "42bd84",
+        "6b9ca5/72": "6bdea5",
+        "8cbdc6/73": "8cffc6",
+        "084273/74": "5a4231",
+        "105294/75": "7b4239",
+        "0863b5/76": "a54263",
+        "188cd6/77": "c65284",
+        "29a5ef/78": "d652ad",
+        "4ac6ff/79": "f7cee7"
+      }
+    },
+    "screw_attack_gravity_2": {
+      "samus/body": {
+        "dead10/65": "21ff31",
+        "e7d610/66": "08ff39",
+        "ffff8c/67": "73ff94",
+        "ff63f7/68": "52ff63",
+        "d6945a/69": "d6ff5a",
+        "ffc68c/70": "ffff8c",
+        "427b84/71": "42ff84",
+        "6b9ca5/72": "6bffa5",
+        "8cbdc6/73": "8cffc6",
+        "084273/74": "5a8431",
+        "105294/75": "7b8439",
+        "0863b5/76": "a58463",
+        "188cd6/77": "c69484",
+        "29a5ef/78": "d694ad",
+        "4ac6ff/79": "f7ffe7"
+      }
+    },
+    "screw_attack_gravity_3": {
+      "samus/body": {
+        "dead10/65": "21ff5a",
+        "e7d610/66": "08ff63",
+        "ffff8c/67": "73ffbd",
+        "ff63f7/68": "52ff8c",
+        "d6945a/69": "d6ff84",
+        "ffc68c/70": "ffffb5",
+        "427b84/71": "42ffad",
+        "6b9ca5/72": "6bffce",
+        "8cbdc6/73": "8cffef",
+        "084273/74": "5ac65a",
+        "105294/75": "7bc663",
+        "0863b5/76": "a5c68c",
+        "188cd6/77": "c6d6ad",
+        "29a5ef/78": "d6d6d6",
+        "4ac6ff/79": "f7ffff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_power_suit_0": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_power_suit_1": {
+      "samus/body": {
+        "dead10/65": "deff8c",
+        "e7d610/66": "e7ff8c",
+        "ffff8c/67": "ffffff",
+        "ff63f7/68": "ffb5ff",
+        "d6945a/69": "d6e7d6",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "42ceff",
+        "6b9ca5/72": "6befff",
+        "8cbdc6/73": "8cffff",
+        "084273/74": "0894ef",
+        "105294/75": "10a5ff",
+        "0863b5/76": "08b5ff",
+        "188cd6/77": "18deff",
+        "29a5ef/78": "29f7ff",
+        "4ac6ff/79": "4affff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_power_suit_2": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_power_suit_3": {
+      "samus/body": {
+        "dead10/65": "deff8c",
+        "e7d610/66": "e7ff8c",
+        "ffff8c/67": "ffffff",
+        "ff63f7/68": "ffb5ff",
+        "d6945a/69": "d6e7d6",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "42ceff",
+        "6b9ca5/72": "6befff",
+        "8cbdc6/73": "8cffff",
+        "084273/74": "0894ef",
+        "105294/75": "10a5ff",
+        "0863b5/76": "08b5ff",
+        "188cd6/77": "18deff",
+        "29a5ef/78": "29f7ff",
+        "4ac6ff/79": "4affff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_power_suit_4": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_power_suit_5": {
+      "samus/body": {
+        "dead10/65": "ded68c",
+        "e7d610/66": "e7ff8c",
+        "ffff8c/67": "ffffff",
+        "ff63f7/68": "ff8cff",
+        "d6945a/69": "d6bdd6",
+        "ffc68c/70": "ffefff",
+        "427b84/71": "42a5ff",
+        "6b9ca5/72": "6bc6ff",
+        "8cbdc6/73": "8ce7ff",
+        "084273/74": "086bef",
+        "105294/75": "107bff",
+        "0863b5/76": "088cff",
+        "188cd6/77": "18b5ff",
+        "29a5ef/78": "29ceff",
+        "4ac6ff/79": "4aefff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_power_suit_6": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_power_suit_7": {
+      "samus/body": {
+        "dead10/65": "dead63",
+        "e7d610/66": "e7d663",
+        "ffff8c/67": "ffffde",
+        "ff63f7/68": "ff63ff",
+        "d6945a/69": "d694ad",
+        "ffc68c/70": "ffc6de",
+        "427b84/71": "427bd6",
+        "6b9ca5/72": "6b9cf7",
+        "8cbdc6/73": "8cbdff",
+        "084273/74": "0842c6",
+        "105294/75": "1052e7",
+        "0863b5/76": "0863ff",
+        "188cd6/77": "188cff",
+        "29a5ef/78": "29a5ff",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_power_suit_8": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_varia_suit_0": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_varia_suit_1": {
+      "samus/body": {
+        "dead10/65": "a584a5",
+        "e7d610/66": "de9494",
+        "ffff8c/67": "ffced6",
+        "ff63f7/68": "ffb5ff",
+        "d6945a/69": "d6e7d6",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "42ceff",
+        "6b9ca5/72": "6befff",
+        "8cbdc6/73": "8cffff",
+        "084273/74": "106ba5",
+        "105294/75": "297bb5",
+        "0863b5/76": "3184c6",
+        "188cd6/77": "4a9cde",
+        "29a5ef/78": "52adef",
+        "4ac6ff/79": "8cdeff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_varia_suit_2": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_varia_suit_3": {
+      "samus/body": {
+        "dead10/65": "a584a5",
+        "e7d610/66": "de9494",
+        "ffff8c/67": "ffced6",
+        "ff63f7/68": "ffb5ff",
+        "d6945a/69": "d6e7d6",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "42ceff",
+        "6b9ca5/72": "6befff",
+        "8cbdc6/73": "8cffff",
+        "084273/74": "106ba5",
+        "105294/75": "297bb5",
+        "0863b5/76": "3184c6",
+        "188cd6/77": "4a9cde",
+        "29a5ef/78": "52adef",
+        "4ac6ff/79": "8cdeff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_varia_suit_4": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_varia_suit_5": {
+      "samus/body": {
+        "dead10/65": "a55aa5",
+        "e7d610/66": "de6b94",
+        "ffff8c/67": "ffa5d6",
+        "ff63f7/68": "ff8cff",
+        "d6945a/69": "d6bdd6",
+        "ffc68c/70": "ffefff",
+        "427b84/71": "42a5ff",
+        "6b9ca5/72": "6bc6ff",
+        "8cbdc6/73": "8ce7ff",
+        "084273/74": "1042a5",
+        "105294/75": "2952b5",
+        "0863b5/76": "315ac6",
+        "188cd6/77": "4a73de",
+        "29a5ef/78": "5284ef",
+        "4ac6ff/79": "8cb5ff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_varia_suit_6": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_varia_suit_7": {
+      "samus/body": {
+        "dead10/65": "a5317b",
+        "e7d610/66": "de426b",
+        "ffff8c/67": "ff7bad",
+        "ff63f7/68": "ff63ff",
+        "d6945a/69": "d694ad",
+        "ffc68c/70": "ffc6de",
+        "427b84/71": "427bd6",
+        "6b9ca5/72": "6b9cf7",
+        "8cbdc6/73": "8cbdff",
+        "084273/74": "10187b",
+        "105294/75": "29298c",
+        "0863b5/76": "31319c",
+        "188cd6/77": "4a4ab5",
+        "29a5ef/78": "525ac6",
+        "4ac6ff/79": "8c8cef"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_varia_suit_8": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_gravity_suit_0": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_gravity_suit_1": {
+      "samus/body": {
+        "dead10/65": "21e7ad",
+        "e7d610/66": "08ffb5",
+        "ffff8c/67": "73ffff",
+        "ff63f7/68": "52ffde",
+        "d6945a/69": "d6e7d6",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "42ceff",
+        "6b9ca5/72": "6befff",
+        "8cbdc6/73": "8cffff",
+        "084273/74": "5a52ad",
+        "105294/75": "7b52b5",
+        "0863b5/76": "a552de",
+        "188cd6/77": "c663ff",
+        "29a5ef/78": "d663ff",
+        "4ac6ff/79": "f7deff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_gravity_suit_2": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_gravity_suit_3": {
+      "samus/body": {
+        "dead10/65": "21e7ad",
+        "e7d610/66": "08ffb5",
+        "ffff8c/67": "73ffff",
+        "ff63f7/68": "52ffde",
+        "d6945a/69": "d6e7d6",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "42ceff",
+        "6b9ca5/72": "6befff",
+        "8cbdc6/73": "8cffff",
+        "084273/74": "5a52ad",
+        "105294/75": "7b52b5",
+        "0863b5/76": "a552de",
+        "188cd6/77": "c663ff",
+        "29a5ef/78": "d663ff",
+        "4ac6ff/79": "f7deff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_gravity_suit_4": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_gravity_suit_5": {
+      "samus/body": {
+        "dead10/65": "21bdad",
+        "e7d610/66": "08deb5",
+        "ffff8c/67": "73ffff",
+        "ff63f7/68": "52ffde",
+        "d6945a/69": "d6bdd6",
+        "ffc68c/70": "ffefff",
+        "427b84/71": "42a5ff",
+        "6b9ca5/72": "6bc6ff",
+        "8cbdc6/73": "8ce7ff",
+        "084273/74": "5a29ad",
+        "105294/75": "7b29b5",
+        "0863b5/76": "a529de",
+        "188cd6/77": "c639ff",
+        "29a5ef/78": "d639ff",
+        "4ac6ff/79": "f7b5ff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_gravity_suit_6": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_gravity_suit_7": {
+      "samus/body": {
+        "dead10/65": "219484",
+        "e7d610/66": "08b58c",
+        "ffff8c/67": "73d6e7",
+        "ff63f7/68": "52e7b5",
+        "d6945a/69": "d694ad",
+        "ffc68c/70": "ffc6de",
+        "427b84/71": "427bd6",
+        "6b9ca5/72": "6b9cf7",
+        "8cbdc6/73": "8cbdff",
+        "084273/74": "5a0084",
+        "105294/75": "7b008c",
+        "0863b5/76": "a500b5",
+        "188cd6/77": "c610d6",
+        "29a5ef/78": "d610ff",
+        "4ac6ff/79": "f78cff"
+      }
+    },
+    "colour_animation_samus_loading_suit_samus_loading_gravity_suit_8": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "suit_power_0": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "suit_varia_0": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "suit_gravity_0": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "beam_power_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "ff7b31",
+        "314263/99": "ad5239",
+        "18294a/100": "6b2921",
+        "a56b42/101": "ffffa5",
+        "ffe7bd/102": "f7e700",
+        "ffc68c/103": "ff5252",
+        "d6945a/104": "ff3131",
+        "ffff8c/105": "000000",
+        "ffffff/106": "000000",
+        "fff7f7/107": "000000",
+        "ffefef/108": "000000",
+        "ffdede/109": "000000",
+        "ffd6d6/110": "000000",
+        "ffcece/111": "521021"
+      }
+    },
+    "beam_wave_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "ff00ff",
+        "314263/99": "b500b5",
+        "18294a/100": "630063",
+        "a56b42/101": "ffb5ff",
+        "ffe7bd/102": "ff73ff",
+        "ffc68c/103": "ff31ff",
+        "d6945a/104": "d600d6",
+        "ffff8c/105": "000000",
+        "ffffff/106": "000000",
+        "fff7f7/107": "000000",
+        "ffefef/108": "000000",
+        "ffdede/109": "000000",
+        "ffd6d6/110": "000000",
+        "ffcece/111": "4a004a"
+      }
+    },
+    "beam_ice_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00b5ff",
+        "314263/99": "007bde",
+        "18294a/100": "0039ad",
+        "a56b42/101": "73deff",
+        "ffe7bd/102": "52c6e7",
+        "ffc68c/103": "299cce",
+        "d6945a/104": "108cbd",
+        "ffff8c/105": "00efff",
+        "ffffff/106": "00def7",
+        "fff7f7/107": "00ceef",
+        "ffefef/108": "00ade7",
+        "ffdede/109": "009cde",
+        "ffd6d6/110": "8ce7ff",
+        "ffcece/111": "003142"
+      }
+    },
+    "beam_ice_wave_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00b5ff",
+        "314263/99": "007bde",
+        "18294a/100": "0039ad",
+        "a56b42/101": "73deff",
+        "ffe7bd/102": "52c6e7",
+        "ffc68c/103": "299cce",
+        "d6945a/104": "108cbd",
+        "ffff8c/105": "00efff",
+        "ffffff/106": "00def7",
+        "fff7f7/107": "00ceef",
+        "ffefef/108": "00ade7",
+        "ffdede/109": "009cde",
+        "ffd6d6/110": "8ce7ff",
+        "ffcece/111": "003142"
+      }
+    },
+    "beam_spazer_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "ffff00",
+        "314263/99": "b58400",
+        "18294a/100": "733900",
+        "a56b42/101": "ffffd6",
+        "ffe7bd/102": "ffff94",
+        "ffc68c/103": "ffff52",
+        "d6945a/104": "dede00",
+        "ffff8c/105": "000000",
+        "ffffff/106": "000000",
+        "fff7f7/107": "000000",
+        "ffefef/108": "000000",
+        "ffdede/109": "000000",
+        "ffd6d6/110": "000000",
+        "ffcece/111": "6b2900"
+      }
+    },
+    "beam_spazer_wave_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "ff00ff",
+        "314263/99": "b500b5",
+        "18294a/100": "630063",
+        "a56b42/101": "ffb5ff",
+        "ffe7bd/102": "ff73ff",
+        "ffc68c/103": "ff31ff",
+        "d6945a/104": "d600d6",
+        "ffff8c/105": "000000",
+        "ffffff/106": "000000",
+        "fff7f7/107": "000000",
+        "ffefef/108": "000000",
+        "ffdede/109": "000000",
+        "ffd6d6/110": "000000",
+        "ffcece/111": "4a004a"
+      }
+    },
+    "beam_spazer_ice_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00b5ff",
+        "314263/99": "007bde",
+        "18294a/100": "0039ad",
+        "a56b42/101": "73deff",
+        "ffe7bd/102": "52c6e7",
+        "ffc68c/103": "299cce",
+        "d6945a/104": "108cbd",
+        "ffff8c/105": "00efff",
+        "ffffff/106": "00def7",
+        "fff7f7/107": "00ceef",
+        "ffefef/108": "00ade7",
+        "ffdede/109": "009cde",
+        "ffd6d6/110": "8ce7ff",
+        "ffcece/111": "003142"
+      }
+    },
+    "beam_spazer_ice_wave_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00b5ff",
+        "314263/99": "007bde",
+        "18294a/100": "0039ad",
+        "a56b42/101": "73deff",
+        "ffe7bd/102": "52c6e7",
+        "ffc68c/103": "299cce",
+        "d6945a/104": "108cbd",
+        "ffff8c/105": "00efff",
+        "ffffff/106": "00def7",
+        "fff7f7/107": "00ceef",
+        "ffefef/108": "00ade7",
+        "ffdede/109": "009cde",
+        "ffd6d6/110": "8ce7ff",
+        "ffcece/111": "003142"
+      }
+    },
+    "beam_plasma_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00ff73",
+        "314263/99": "00a54a",
+        "18294a/100": "006329",
+        "a56b42/101": "d6ffd6",
+        "ffe7bd/102": "94ff94",
+        "ffc68c/103": "52ff52",
+        "d6945a/104": "00ff00",
+        "ffff8c/105": "000000",
+        "ffffff/106": "000000",
+        "fff7f7/107": "000000",
+        "ffefef/108": "000000",
+        "ffdede/109": "000000",
+        "ffd6d6/110": "000000",
+        "ffcece/111": "004a10"
+      }
+    },
+    "beam_plasma_wave_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00ff73",
+        "314263/99": "00a54a",
+        "18294a/100": "006329",
+        "a56b42/101": "d6ffd6",
+        "ffe7bd/102": "94ff94",
+        "ffc68c/103": "52ff52",
+        "d6945a/104": "00ff00",
+        "ffff8c/105": "000000",
+        "ffffff/106": "000000",
+        "fff7f7/107": "000000",
+        "ffefef/108": "000000",
+        "ffdede/109": "000000",
+        "ffd6d6/110": "000000",
+        "ffcece/111": "004a10"
+      }
+    },
+    "beam_plasma_ice_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00b5ff",
+        "314263/99": "007bde",
+        "18294a/100": "0039ad",
+        "a56b42/101": "73deff",
+        "ffe7bd/102": "52c6e7",
+        "ffc68c/103": "299cce",
+        "d6945a/104": "108cbd",
+        "ffff8c/105": "00efff",
+        "ffffff/106": "00def7",
+        "fff7f7/107": "00ceef",
+        "ffefef/108": "00ade7",
+        "ffdede/109": "009cde",
+        "ffd6d6/110": "8ce7ff",
+        "ffcece/111": "003142"
+      }
+    },
+    "beam_plasma_ice_wave_0": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "00b5ff",
+        "314263/99": "007bde",
+        "18294a/100": "0039ad",
+        "a56b42/101": "73deff",
+        "ffe7bd/102": "52c6e7",
+        "ffc68c/103": "299cce",
+        "d6945a/104": "108cbd",
+        "ffff8c/105": "00efff",
+        "ffffff/106": "00def7",
+        "fff7f7/107": "00ceef",
+        "ffefef/108": "00ade7",
+        "ffdede/109": "009cde",
+        "ffd6d6/110": "8ce7ff",
+        "ffcece/111": "003142"
+      }
+    },
+    "beam_spazer_plasma_wave_0": {
+      "samus/body": {
+        "e7d610/97": "103163",
+        "dead10/98": "1008b5",
+        "314263/99": "633921",
+        "18294a/100": "6badde",
+        "a56b42/101": "ce4252",
+        "ffe7bd/102": "7b0000",
+        "ffc68c/103": "5229ff",
+        "d6945a/104": "391800",
+        "ffff8c/105": "6b2939",
+        "ffffff/106": "524294",
+        "fff7f7/107": "6b1000",
+        "ffefef/108": "847b31",
+        "ffdede/109": "4ab59c",
+        "ffd6d6/110": "0000e7",
+        "ffcece/111": "a5425a"
+      }
+    },
+    "beam_spazer_plasma_ice_0": {
+      "samus/body": {
+        "e7d610/97": "000000",
+        "dead10/98": "000000",
+        "314263/99": "000000",
+        "18294a/100": "000000",
+        "a56b42/101": "000000",
+        "ffe7bd/102": "000000",
+        "ffc68c/103": "000000",
+        "d6945a/104": "000000",
+        "ffff8c/105": "000000",
+        "ffffff/106": "000000",
+        "fff7f7/107": "000000",
+        "ffefef/108": "000000",
+        "ffdede/109": "000000",
+        "ffd6d6/110": "000000",
+        "ffcece/111": "000000"
+      }
+    },
+    "death_power_0": {
+      "samus/body": {
+        "dead10/65": "dead10",
+        "e7d610/66": "e7d610",
+        "ffff8c/67": "ffff8c",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "084273",
+        "105294/75": "105294",
+        "0863b5/76": "0863b5",
+        "188cd6/77": "188cd6",
+        "29a5ef/78": "29a5ef",
+        "4ac6ff/79": "4ac6ff"
+      }
+    },
+    "death_power_1": {
+      "samus/body": {
+        "dead10/65": "ffff00",
+        "e7d610/66": "ffff00",
+        "ffff8c/67": "ffff00",
+        "ff63f7/68": "ffff00",
+        "d6945a/69": "ffff00",
+        "ffc68c/70": "ffff00",
+        "427b84/71": "ffff00",
+        "6b9ca5/72": "ffff00",
+        "8cbdc6/73": "ffff00",
+        "084273/74": "ffff00",
+        "105294/75": "ffff00",
+        "0863b5/76": "ffff00",
+        "188cd6/77": "ffff00",
+        "29a5ef/78": "ffff00",
+        "4ac6ff/79": "ffff00"
+      }
+    },
+    "death_power_2": {
+      "samus/body": {
+        "dead10/65": "debd29",
+        "e7d610/66": "e7de31",
+        "ffff8c/67": "ffff9c",
+        "ff63f7/68": "ff7bf7",
+        "d6945a/69": "d6a573",
+        "ffc68c/70": "ffc694",
+        "427b84/71": "5a8c94",
+        "6b9ca5/72": "84adad",
+        "8cbdc6/73": "9cc6ce",
+        "084273/74": "295a84",
+        "105294/75": "296b9c",
+        "0863b5/76": "217bbd",
+        "188cd6/77": "3994d6",
+        "29a5ef/78": "42adef",
+        "4ac6ff/79": "63ceff"
+      }
+    },
+    "death_power_3": {
+      "samus/body": {
+        "dead10/65": "e7c64a",
+        "e7d610/66": "efe74a",
+        "ffff8c/67": "ffffad",
+        "ff63f7/68": "ff8cf7",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "427394",
+        "105294/75": "4a84ad",
+        "0863b5/76": "428cc6",
+        "188cd6/77": "52a5de",
+        "29a5ef/78": "5abdef",
+        "4ac6ff/79": "7bd6ff"
+      }
+    },
+    "death_power_4": {
+      "samus/body": {
+        "dead10/65": "efce6b",
+        "e7d610/66": "efe76b",
+        "ffff8c/67": "ffffbd",
+        "ff63f7/68": "ffa5f7",
+        "d6945a/69": "e7bd9c",
+        "ffc68c/70": "ffd6b5",
+        "427b84/71": "8cadb5",
+        "6b9ca5/72": "a5c6c6",
+        "8cbdc6/73": "bdd6de",
+        "084273/74": "638ca5",
+        "105294/75": "6b94bd",
+        "0863b5/76": "639cce",
+        "188cd6/77": "73b5e7",
+        "29a5ef/78": "7bc6f7",
+        "4ac6ff/79": "8cdeff"
+      }
+    },
+    "death_power_5": {
+      "samus/body": {
+        "dead10/65": "efd68c",
+        "e7d610/66": "f7ef8c",
+        "ffff8c/67": "ffffc6",
+        "ff63f7/68": "ffb5ff",
+        "d6945a/69": "e7cead",
+        "ffc68c/70": "ffdec6",
+        "427b84/71": "a5bdc6",
+        "6b9ca5/72": "b5ced6",
+        "8cbdc6/73": "c6dee7",
+        "084273/74": "84a5bd",
+        "105294/75": "84adc6",
+        "0863b5/76": "84b5de",
+        "188cd6/77": "8cc6e7",
+        "29a5ef/78": "94d6f7",
+        "4ac6ff/79": "a5e7ff"
+      }
+    },
+    "death_power_6": {
+      "samus/body": {
+        "dead10/65": "f7e7a5",
+        "e7d610/66": "f7f7a5",
+        "ffff8c/67": "ffffd6",
+        "ff63f7/68": "ffc6ff",
+        "d6945a/69": "efd6c6",
+        "ffc68c/70": "ffe7d6",
+        "427b84/71": "b5ced6",
+        "6b9ca5/72": "cedede",
+        "8cbdc6/73": "d6e7e7",
+        "084273/74": "a5bdce",
+        "105294/75": "a5bdd6",
+        "0863b5/76": "a5c6e7",
+        "188cd6/77": "add6ef",
+        "29a5ef/78": "addef7",
+        "4ac6ff/79": "bdefff"
+      }
+    },
+    "death_power_7": {
+      "samus/body": {
+        "dead10/65": "f7efc6",
+        "e7d610/66": "fff7c6",
+        "ffff8c/67": "ffffe7",
+        "ff63f7/68": "ffdeff",
+        "d6945a/69": "f7e7d6",
+        "ffc68c/70": "ffefe7",
+        "427b84/71": "cedede",
+        "6b9ca5/72": "dee7ef",
+        "8cbdc6/73": "e7efef",
+        "084273/74": "c6d6de",
+        "105294/75": "c6d6e7",
+        "0863b5/76": "c6deef",
+        "188cd6/77": "c6e7f7",
+        "29a5ef/78": "cee7ff",
+        "4ac6ff/79": "d6f7ff"
+      }
+    },
+    "death_power_8": {
+      "samus/body": {
+        "dead10/65": "fff7e7",
+        "e7d610/66": "ffffe7",
+        "ffff8c/67": "fffff7",
+        "ff63f7/68": "ffefff",
+        "d6945a/69": "fff7ef",
+        "ffc68c/70": "fff7f7",
+        "427b84/71": "e7efef",
+        "6b9ca5/72": "eff7f7",
+        "8cbdc6/73": "f7f7f7",
+        "084273/74": "e7e7ef",
+        "105294/75": "e7eff7",
+        "0863b5/76": "e7eff7",
+        "188cd6/77": "e7f7ff",
+        "29a5ef/78": "e7f7ff",
+        "4ac6ff/79": "eff7ff"
+      }
+    },
+    "death_power_9": {
+      "samus/body": {
+        "dead10/65": "ffffff",
+        "e7d610/66": "ffffff",
+        "ffff8c/67": "ffffff",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffffff",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "ffffff",
+        "6b9ca5/72": "ffffff",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "ffffff",
+        "105294/75": "ffffff",
+        "0863b5/76": "ffffff",
+        "188cd6/77": "ffffff",
+        "29a5ef/78": "ffffff",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "death_varia_0": {
+      "samus/body": {
+        "dead10/65": "a53129",
+        "e7d610/66": "de4218",
+        "ffff8c/67": "ff7b5a",
+        "ff63f7/68": "ff63f7",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "101829",
+        "105294/75": "292939",
+        "0863b5/76": "31314a",
+        "188cd6/77": "4a4a63",
+        "29a5ef/78": "525a73",
+        "4ac6ff/79": "8c8c9c"
+      }
+    },
+    "death_varia_1": {
+      "samus/body": {
+        "dead10/65": "ffff00",
+        "e7d610/66": "ffff00",
+        "ffff8c/67": "ffff00",
+        "ff63f7/68": "ffff00",
+        "d6945a/69": "ffff00",
+        "ffc68c/70": "ffff00",
+        "427b84/71": "ffff00",
+        "6b9ca5/72": "ffff00",
+        "8cbdc6/73": "ffff00",
+        "084273/74": "ffff00",
+        "105294/75": "ffff00",
+        "0863b5/76": "ffff00",
+        "188cd6/77": "ffff00",
+        "29a5ef/78": "ffff00",
+        "4ac6ff/79": "ffff00"
+      }
+    },
+    "death_varia_2": {
+      "samus/body": {
+        "dead10/65": "b54a4a",
+        "e7d610/66": "de5a39",
+        "ffff8c/67": "ff8c6b",
+        "ff63f7/68": "ff7bf7",
+        "d6945a/69": "d6a573",
+        "ffc68c/70": "ffc694",
+        "427b84/71": "5a8c94",
+        "6b9ca5/72": "84adad",
+        "8cbdc6/73": "9cc6ce",
+        "084273/74": "313142",
+        "105294/75": "424252",
+        "0863b5/76": "4a5263",
+        "188cd6/77": "5a6373",
+        "29a5ef/78": "6b7384",
+        "4ac6ff/79": "949cad"
+      }
+    },
+    "death_varia_3": {
+      "samus/body": {
+        "dead10/65": "bd6363",
+        "e7d610/66": "e77352",
+        "ffff8c/67": "ff9c84",
+        "ff63f7/68": "ff8cf7",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "52525a",
+        "105294/75": "5a636b",
+        "0863b5/76": "636b73",
+        "188cd6/77": "737b8c",
+        "29a5ef/78": "848494",
+        "4ac6ff/79": "a5adb5"
+      }
+    },
+    "death_varia_4": {
+      "samus/body": {
+        "dead10/65": "c6847b",
+        "e7d610/66": "e78c73",
+        "ffff8c/67": "ffad9c",
+        "ff63f7/68": "ffa5f7",
+        "d6945a/69": "e7bd9c",
+        "ffc68c/70": "ffd6b5",
+        "427b84/71": "8cadb5",
+        "6b9ca5/72": "a5c6c6",
+        "8cbdc6/73": "bdd6de",
+        "084273/74": "6b6b7b",
+        "105294/75": "7b7b84",
+        "0863b5/76": "7b848c",
+        "188cd6/77": "8c949c",
+        "29a5ef/78": "949ca5",
+        "4ac6ff/79": "b5bdc6"
+      }
+    },
+    "death_varia_5": {
+      "samus/body": {
+        "dead10/65": "d69c94",
+        "e7d610/66": "efa58c",
+        "ffff8c/67": "ffbdad",
+        "ff63f7/68": "ffb5ff",
+        "d6945a/69": "e7cead",
+        "ffc68c/70": "ffdec6",
+        "427b84/71": "a5bdc6",
+        "6b9ca5/72": "b5ced6",
+        "8cbdc6/73": "c6dee7",
+        "084273/74": "8c8c94",
+        "105294/75": "94949c",
+        "0863b5/76": "9c9ca5",
+        "188cd6/77": "a5a5b5",
+        "29a5ef/78": "adadbd",
+        "4ac6ff/79": "c6c6ce"
+      }
+    },
+    "death_varia_6": {
+      "samus/body": {
+        "dead10/65": "deb5b5",
+        "e7d610/66": "f7bdad",
+        "ffff8c/67": "ffcec6",
+        "ff63f7/68": "ffc6ff",
+        "d6945a/69": "efd6c6",
+        "ffc68c/70": "ffe7d6",
+        "427b84/71": "b5ced6",
+        "6b9ca5/72": "cedede",
+        "8cbdc6/73": "d6e7e7",
+        "084273/74": "adadad",
+        "105294/75": "adadb5",
+        "0863b5/76": "b5b5bd",
+        "188cd6/77": "bdbdc6",
+        "29a5ef/78": "c6c6ce",
+        "4ac6ff/79": "d6d6de"
+      }
+    },
+    "death_varia_7": {
+      "samus/body": {
+        "dead10/65": "efcece",
+        "e7d610/66": "f7d6c6",
+        "ffff8c/67": "ffded6",
+        "ff63f7/68": "ffdeff",
+        "d6945a/69": "f7e7d6",
+        "ffc68c/70": "ffefe7",
+        "427b84/71": "cedede",
+        "6b9ca5/72": "dee7ef",
+        "8cbdc6/73": "e7efef",
+        "084273/74": "c6c6ce",
+        "105294/75": "cecece",
+        "0863b5/76": "ceced6",
+        "188cd6/77": "d6d6d6",
+        "29a5ef/78": "d6d6de",
+        "4ac6ff/79": "e7e7e7"
+      }
+    },
+    "death_varia_8": {
+      "samus/body": {
+        "dead10/65": "f7e7e7",
+        "e7d610/66": "ffe7e7",
+        "ffff8c/67": "ffefef",
+        "ff63f7/68": "ffefff",
+        "d6945a/69": "fff7ef",
+        "ffc68c/70": "fff7f7",
+        "427b84/71": "e7efef",
+        "6b9ca5/72": "eff7f7",
+        "8cbdc6/73": "f7f7f7",
+        "084273/74": "e7e7e7",
+        "105294/75": "e7e7e7",
+        "0863b5/76": "e7e7ef",
+        "188cd6/77": "efefef",
+        "29a5ef/78": "efefef",
+        "4ac6ff/79": "f7f7f7"
+      }
+    },
+    "death_varia_9": {
+      "samus/body": {
+        "dead10/65": "ffffff",
+        "e7d610/66": "ffffff",
+        "ffff8c/67": "ffffff",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffffff",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "ffffff",
+        "6b9ca5/72": "ffffff",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "ffffff",
+        "105294/75": "ffffff",
+        "0863b5/76": "ffffff",
+        "188cd6/77": "ffffff",
+        "29a5ef/78": "ffffff",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "death_gravity_0": {
+      "samus/body": {
+        "dead10/65": "219431",
+        "e7d610/66": "08b539",
+        "ffff8c/67": "73d694",
+        "ff63f7/68": "52e763",
+        "d6945a/69": "d6945a",
+        "ffc68c/70": "ffc68c",
+        "427b84/71": "427b84",
+        "6b9ca5/72": "6b9ca5",
+        "8cbdc6/73": "8cbdc6",
+        "084273/74": "5a0031",
+        "105294/75": "7b0039",
+        "0863b5/76": "a50063",
+        "188cd6/77": "c61084",
+        "29a5ef/78": "d610ad",
+        "4ac6ff/79": "f78ce7"
+      }
+    },
+    "death_gravity_1": {
+      "samus/body": {
+        "dead10/65": "ffff00",
+        "e7d610/66": "ffff00",
+        "ffff8c/67": "ffff00",
+        "ff63f7/68": "ffff00",
+        "d6945a/69": "ffff00",
+        "ffc68c/70": "ffff00",
+        "427b84/71": "ffff00",
+        "6b9ca5/72": "ffff00",
+        "8cbdc6/73": "ffff00",
+        "084273/74": "ffff00",
+        "105294/75": "ffff00",
+        "0863b5/76": "ffff00",
+        "188cd6/77": "ffff00",
+        "29a5ef/78": "ffff00",
+        "4ac6ff/79": "ffff00"
+      }
+    },
+    "death_gravity_2": {
+      "samus/body": {
+        "dead10/65": "39a54a",
+        "e7d610/66": "21bd52",
+        "ffff8c/67": "84de9c",
+        "ff63f7/68": "6be773",
+        "d6945a/69": "d6a573",
+        "ffc68c/70": "ffc694",
+        "427b84/71": "5a8c94",
+        "6b9ca5/72": "84adad",
+        "8cbdc6/73": "9cc6ce",
+        "084273/74": "73214a",
+        "105294/75": "8c2152",
+        "0863b5/76": "b5217b",
+        "188cd6/77": "ce2994",
+        "29a5ef/78": "de31bd",
+        "4ac6ff/79": "f79ce7"
+      }
+    },
+    "death_gravity_3": {
+      "samus/body": {
+        "dead10/65": "5ab563",
+        "e7d610/66": "42c66b",
+        "ffff8c/67": "9ce7ad",
+        "ff63f7/68": "7be784",
+        "d6945a/69": "dead84",
+        "ffc68c/70": "ffcea5",
+        "427b84/71": "739ca5",
+        "6b9ca5/72": "94b5bd",
+        "8cbdc6/73": "adced6",
+        "084273/74": "844263",
+        "105294/75": "9c426b",
+        "0863b5/76": "bd428c",
+        "188cd6/77": "d64aa5",
+        "29a5ef/78": "e74ac6",
+        "4ac6ff/79": "f7a5e7"
+      }
+    },
+    "death_gravity_4": {
+      "samus/body": {
+        "dead10/65": "73bd7b",
+        "e7d610/66": "63ce84",
+        "ffff8c/67": "ade7bd",
+        "ff63f7/68": "94ef9c",
+        "d6945a/69": "e7bd9c",
+        "ffc68c/70": "ffd6b5",
+        "427b84/71": "8cadb5",
+        "6b9ca5/72": "a5c6c6",
+        "8cbdc6/73": "bdd6de",
+        "084273/74": "9c637b",
+        "105294/75": "ad6384",
+        "0863b5/76": "ce639c",
+        "188cd6/77": "de6bb5",
+        "29a5ef/78": "e76bce",
+        "4ac6ff/79": "f7b5ef"
+      }
+    },
+    "death_gravity_5": {
+      "samus/body": {
+        "dead10/65": "94ce9c",
+        "e7d610/66": "84de9c",
+        "ffff8c/67": "bdefce",
+        "ff63f7/68": "adefad",
+        "d6945a/69": "e7cead",
+        "ffc68c/70": "ffdec6",
+        "427b84/71": "a5bdc6",
+        "6b9ca5/72": "b5ced6",
+        "8cbdc6/73": "c6dee7",
+        "084273/74": "ad849c",
+        "105294/75": "bd849c",
+        "0863b5/76": "d684b5",
+        "188cd6/77": "e784c6",
+        "29a5ef/78": "ef8cd6",
+        "4ac6ff/79": "ffc6ef"
+      }
+    },
+    "death_gravity_6": {
+      "samus/body": {
+        "dead10/65": "add6b5",
+        "e7d610/66": "a5e7b5",
+        "ffff8c/67": "cef7d6",
+        "ff63f7/68": "bdf7c6",
+        "d6945a/69": "efd6c6",
+        "ffc68c/70": "ffe7d6",
+        "427b84/71": "b5ced6",
+        "6b9ca5/72": "cedede",
+        "8cbdc6/73": "d6e7e7",
+        "084273/74": "c6a5b5",
+        "105294/75": "cea5b5",
+        "0863b5/76": "dea5c6",
+        "188cd6/77": "e7a5d6",
+        "29a5ef/78": "f7a5e7",
+        "4ac6ff/79": "ffd6f7"
+      }
+    },
+    "death_gravity_7": {
+      "samus/body": {
+        "dead10/65": "cee7ce",
+        "e7d610/66": "c6efce",
+        "ffff8c/67": "def7e7",
+        "ff63f7/68": "d6f7d6",
+        "d6945a/69": "f7e7d6",
+        "ffc68c/70": "ffefe7",
+        "427b84/71": "cedede",
+        "6b9ca5/72": "dee7ef",
+        "8cbdc6/73": "e7efef",
+        "084273/74": "d6bdce",
+        "105294/75": "dec6ce",
+        "0863b5/76": "efc6de",
+        "188cd6/77": "efc6e7",
+        "29a5ef/78": "f7c6ef",
+        "4ac6ff/79": "ffe7f7"
+      }
+    },
+    "death_gravity_8": {
+      "samus/body": {
+        "dead10/65": "e7f7e7",
+        "e7d610/66": "e7f7e7",
+        "ffff8c/67": "effff7",
+        "ff63f7/68": "efffef",
+        "d6945a/69": "fff7ef",
+        "ffc68c/70": "fff7f7",
+        "427b84/71": "e7efef",
+        "6b9ca5/72": "eff7f7",
+        "8cbdc6/73": "f7f7f7",
+        "084273/74": "efdee7",
+        "105294/75": "efe7e7",
+        "0863b5/76": "f7deef",
+        "188cd6/77": "f7e7f7",
+        "29a5ef/78": "ffe7f7",
+        "4ac6ff/79": "fff7ff"
+      }
+    },
+    "death_gravity_9": {
+      "samus/body": {
+        "dead10/65": "ffffff",
+        "e7d610/66": "ffffff",
+        "ffff8c/67": "ffffff",
+        "ff63f7/68": "ffffff",
+        "d6945a/69": "ffffff",
+        "ffc68c/70": "ffffff",
+        "427b84/71": "ffffff",
+        "6b9ca5/72": "ffffff",
+        "8cbdc6/73": "ffffff",
+        "084273/74": "ffffff",
+        "105294/75": "ffffff",
+        "0863b5/76": "ffffff",
+        "188cd6/77": "ffffff",
+        "29a5ef/78": "ffffff",
+        "4ac6ff/79": "ffffff"
+      }
+    },
+    "death_whiteout_0": {
+      "samus/body": {
+        "e7d610/97": "080808",
+        "dead10/98": "080808",
+        "314263/99": "080808",
+        "18294a/100": "080808",
+        "a56b42/101": "080808",
+        "ffe7bd/102": "080808",
+        "ffc68c/103": "080808",
+        "d6945a/104": "080808",
+        "ffff8c/105": "080808",
+        "ffffff/106": "080808",
+        "fff7f7/107": "080808",
+        "ffefef/108": "080808",
+        "ffdede/109": "080808",
+        "ffd6d6/110": "080808",
+        "ffcece/111": "080808"
+      }
+    },
+    "death_whiteout_1": {
+      "samus/body": {
+        "e7d610/97": "181818",
+        "dead10/98": "181818",
+        "314263/99": "181818",
+        "18294a/100": "181818",
+        "a56b42/101": "181818",
+        "ffe7bd/102": "181818",
+        "ffc68c/103": "181818",
+        "d6945a/104": "181818",
+        "ffff8c/105": "181818",
+        "ffffff/106": "181818",
+        "fff7f7/107": "181818",
+        "ffefef/108": "181818",
+        "ffdede/109": "181818",
+        "ffd6d6/110": "181818",
+        "ffcece/111": "181818"
+      }
+    },
+    "death_whiteout_2": {
+      "samus/body": {
+        "e7d610/97": "292929",
+        "dead10/98": "292929",
+        "314263/99": "292929",
+        "18294a/100": "292929",
+        "a56b42/101": "292929",
+        "ffe7bd/102": "292929",
+        "ffc68c/103": "292929",
+        "d6945a/104": "292929",
+        "ffff8c/105": "292929",
+        "ffffff/106": "292929",
+        "fff7f7/107": "292929",
+        "ffefef/108": "292929",
+        "ffdede/109": "292929",
+        "ffd6d6/110": "292929",
+        "ffcece/111": "292929"
+      }
+    },
+    "death_whiteout_3": {
+      "samus/body": {
+        "e7d610/97": "393939",
+        "dead10/98": "393939",
+        "314263/99": "393939",
+        "18294a/100": "393939",
+        "a56b42/101": "393939",
+        "ffe7bd/102": "393939",
+        "ffc68c/103": "393939",
+        "d6945a/104": "393939",
+        "ffff8c/105": "393939",
+        "ffffff/106": "393939",
+        "fff7f7/107": "393939",
+        "ffefef/108": "393939",
+        "ffdede/109": "393939",
+        "ffd6d6/110": "393939",
+        "ffcece/111": "393939"
+      }
+    },
+    "death_whiteout_4": {
+      "samus/body": {
+        "e7d610/97": "4a4a4a",
+        "dead10/98": "4a4a4a",
+        "314263/99": "4a4a4a",
+        "18294a/100": "4a4a4a",
+        "a56b42/101": "4a4a4a",
+        "ffe7bd/102": "4a4a4a",
+        "ffc68c/103": "4a4a4a",
+        "d6945a/104": "4a4a4a",
+        "ffff8c/105": "4a4a4a",
+        "ffffff/106": "4a4a4a",
+        "fff7f7/107": "4a4a4a",
+        "ffefef/108": "4a4a4a",
+        "ffdede/109": "4a4a4a",
+        "ffd6d6/110": "4a4a4a",
+        "ffcece/111": "4a4a4a"
+      }
+    },
+    "death_whiteout_5": {
+      "samus/body": {
+        "e7d610/97": "5a5a5a",
+        "dead10/98": "5a5a5a",
+        "314263/99": "5a5a5a",
+        "18294a/100": "5a5a5a",
+        "a56b42/101": "5a5a5a",
+        "ffe7bd/102": "5a5a5a",
+        "ffc68c/103": "5a5a5a",
+        "d6945a/104": "5a5a5a",
+        "ffff8c/105": "5a5a5a",
+        "ffffff/106": "5a5a5a",
+        "fff7f7/107": "5a5a5a",
+        "ffefef/108": "5a5a5a",
+        "ffdede/109": "5a5a5a",
+        "ffd6d6/110": "5a5a5a",
+        "ffcece/111": "5a5a5a"
+      }
+    },
+    "death_whiteout_6": {
+      "samus/body": {
+        "e7d610/97": "6b6b6b",
+        "dead10/98": "6b6b6b",
+        "314263/99": "6b6b6b",
+        "18294a/100": "6b6b6b",
+        "a56b42/101": "6b6b6b",
+        "ffe7bd/102": "6b6b6b",
+        "ffc68c/103": "6b6b6b",
+        "d6945a/104": "6b6b6b",
+        "ffff8c/105": "6b6b6b",
+        "ffffff/106": "6b6b6b",
+        "fff7f7/107": "6b6b6b",
+        "ffefef/108": "6b6b6b",
+        "ffdede/109": "6b6b6b",
+        "ffd6d6/110": "6b6b6b",
+        "ffcece/111": "6b6b6b"
+      }
+    },
+    "death_whiteout_7": {
+      "samus/body": {
+        "e7d610/97": "848484",
+        "dead10/98": "848484",
+        "314263/99": "848484",
+        "18294a/100": "848484",
+        "a56b42/101": "848484",
+        "ffe7bd/102": "848484",
+        "ffc68c/103": "848484",
+        "d6945a/104": "848484",
+        "ffff8c/105": "848484",
+        "ffffff/106": "848484",
+        "fff7f7/107": "848484",
+        "ffefef/108": "848484",
+        "ffdede/109": "848484",
+        "ffd6d6/110": "848484",
+        "ffcece/111": "848484"
+      }
+    },
+    "death_whiteout_8": {
+      "samus/body": {
+        "e7d610/97": "949494",
+        "dead10/98": "949494",
+        "314263/99": "949494",
+        "18294a/100": "949494",
+        "a56b42/101": "949494",
+        "ffe7bd/102": "949494",
+        "ffc68c/103": "949494",
+        "d6945a/104": "949494",
+        "ffff8c/105": "949494",
+        "ffffff/106": "949494",
+        "fff7f7/107": "949494",
+        "ffefef/108": "949494",
+        "ffdede/109": "949494",
+        "ffd6d6/110": "949494",
+        "ffcece/111": "949494"
+      }
+    },
+    "death_whiteout_9": {
+      "samus/body": {
+        "e7d610/97": "9c9c9c",
+        "dead10/98": "9c9c9c",
+        "314263/99": "9c9c9c",
+        "18294a/100": "9c9c9c",
+        "a56b42/101": "9c9c9c",
+        "ffe7bd/102": "9c9c9c",
+        "ffc68c/103": "9c9c9c",
+        "d6945a/104": "9c9c9c",
+        "ffff8c/105": "9c9c9c",
+        "ffffff/106": "9c9c9c",
+        "fff7f7/107": "9c9c9c",
+        "ffefef/108": "9c9c9c",
+        "ffdede/109": "9c9c9c",
+        "ffd6d6/110": "9c9c9c",
+        "ffcece/111": "9c9c9c"
+      }
+    },
+    "death_whiteout_10": {
+      "samus/body": {
+        "e7d610/97": "a5a5a5",
+        "dead10/98": "a5a5a5",
+        "314263/99": "a5a5a5",
+        "18294a/100": "a5a5a5",
+        "a56b42/101": "a5a5a5",
+        "ffe7bd/102": "a5a5a5",
+        "ffc68c/103": "a5a5a5",
+        "d6945a/104": "a5a5a5",
+        "ffff8c/105": "a5a5a5",
+        "ffffff/106": "a5a5a5",
+        "fff7f7/107": "a5a5a5",
+        "ffefef/108": "a5a5a5",
+        "ffdede/109": "a5a5a5",
+        "ffd6d6/110": "a5a5a5",
+        "ffcece/111": "a5a5a5"
+      }
+    },
+    "death_whiteout_11": {
+      "samus/body": {
+        "e7d610/97": "adadad",
+        "dead10/98": "adadad",
+        "314263/99": "adadad",
+        "18294a/100": "adadad",
+        "a56b42/101": "adadad",
+        "ffe7bd/102": "adadad",
+        "ffc68c/103": "adadad",
+        "d6945a/104": "adadad",
+        "ffff8c/105": "adadad",
+        "ffffff/106": "adadad",
+        "fff7f7/107": "adadad",
+        "ffefef/108": "adadad",
+        "ffdede/109": "adadad",
+        "ffd6d6/110": "adadad",
+        "ffcece/111": "adadad"
+      }
+    },
+    "death_whiteout_12": {
+      "samus/body": {
+        "e7d610/97": "b5b5b5",
+        "dead10/98": "b5b5b5",
+        "314263/99": "b5b5b5",
+        "18294a/100": "b5b5b5",
+        "a56b42/101": "b5b5b5",
+        "ffe7bd/102": "b5b5b5",
+        "ffc68c/103": "b5b5b5",
+        "d6945a/104": "b5b5b5",
+        "ffff8c/105": "b5b5b5",
+        "ffffff/106": "b5b5b5",
+        "fff7f7/107": "b5b5b5",
+        "ffefef/108": "b5b5b5",
+        "ffdede/109": "b5b5b5",
+        "ffd6d6/110": "b5b5b5",
+        "ffcece/111": "b5b5b5"
+      }
+    },
+    "death_whiteout_13": {
+      "samus/body": {
+        "e7d610/97": "bdbdbd",
+        "dead10/98": "bdbdbd",
+        "314263/99": "bdbdbd",
+        "18294a/100": "bdbdbd",
+        "a56b42/101": "bdbdbd",
+        "ffe7bd/102": "bdbdbd",
+        "ffc68c/103": "bdbdbd",
+        "d6945a/104": "bdbdbd",
+        "ffff8c/105": "bdbdbd",
+        "ffffff/106": "bdbdbd",
+        "fff7f7/107": "bdbdbd",
+        "ffefef/108": "bdbdbd",
+        "ffdede/109": "bdbdbd",
+        "ffd6d6/110": "bdbdbd",
+        "ffcece/111": "bdbdbd"
+      }
+    },
+    "death_whiteout_14": {
+      "samus/body": {
+        "e7d610/97": "c6c6c6",
+        "dead10/98": "c6c6c6",
+        "314263/99": "c6c6c6",
+        "18294a/100": "c6c6c6",
+        "a56b42/101": "c6c6c6",
+        "ffe7bd/102": "c6c6c6",
+        "ffc68c/103": "c6c6c6",
+        "d6945a/104": "c6c6c6",
+        "ffff8c/105": "c6c6c6",
+        "ffffff/106": "c6c6c6",
+        "fff7f7/107": "c6c6c6",
+        "ffefef/108": "c6c6c6",
+        "ffdede/109": "c6c6c6",
+        "ffd6d6/110": "c6c6c6",
+        "ffcece/111": "c6c6c6"
+      }
+    },
+    "death_whiteout_15": {
+      "samus/body": {
+        "e7d610/97": "cecece",
+        "dead10/98": "cecece",
+        "314263/99": "cecece",
+        "18294a/100": "cecece",
+        "a56b42/101": "cecece",
+        "ffe7bd/102": "cecece",
+        "ffc68c/103": "cecece",
+        "d6945a/104": "cecece",
+        "ffff8c/105": "cecece",
+        "ffffff/106": "cecece",
+        "fff7f7/107": "cecece",
+        "ffefef/108": "cecece",
+        "ffdede/109": "cecece",
+        "ffd6d6/110": "cecece",
+        "ffcece/111": "cecece"
+      }
+    },
+    "death_whiteout_16": {
+      "samus/body": {
+        "e7d610/97": "d6d6d6",
+        "dead10/98": "d6d6d6",
+        "314263/99": "d6d6d6",
+        "18294a/100": "d6d6d6",
+        "a56b42/101": "d6d6d6",
+        "ffe7bd/102": "d6d6d6",
+        "ffc68c/103": "d6d6d6",
+        "d6945a/104": "d6d6d6",
+        "ffff8c/105": "d6d6d6",
+        "ffffff/106": "d6d6d6",
+        "fff7f7/107": "d6d6d6",
+        "ffefef/108": "d6d6d6",
+        "ffdede/109": "d6d6d6",
+        "ffd6d6/110": "d6d6d6",
+        "ffcece/111": "d6d6d6"
+      }
+    },
+    "death_whiteout_17": {
+      "samus/body": {
+        "e7d610/97": "dedede",
+        "dead10/98": "dedede",
+        "314263/99": "dedede",
+        "18294a/100": "dedede",
+        "a56b42/101": "dedede",
+        "ffe7bd/102": "dedede",
+        "ffc68c/103": "dedede",
+        "d6945a/104": "dedede",
+        "ffff8c/105": "dedede",
+        "ffffff/106": "dedede",
+        "fff7f7/107": "dedede",
+        "ffefef/108": "dedede",
+        "ffdede/109": "dedede",
+        "ffd6d6/110": "dedede",
+        "ffcece/111": "dedede"
+      }
+    },
+    "death_whiteout_18": {
+      "samus/body": {
+        "e7d610/97": "e7e7e7",
+        "dead10/98": "e7e7e7",
+        "314263/99": "e7e7e7",
+        "18294a/100": "e7e7e7",
+        "a56b42/101": "e7e7e7",
+        "ffe7bd/102": "e7e7e7",
+        "ffc68c/103": "e7e7e7",
+        "d6945a/104": "e7e7e7",
+        "ffff8c/105": "e7e7e7",
+        "ffffff/106": "e7e7e7",
+        "fff7f7/107": "e7e7e7",
+        "ffefef/108": "e7e7e7",
+        "ffdede/109": "e7e7e7",
+        "ffd6d6/110": "e7e7e7",
+        "ffcece/111": "e7e7e7"
+      }
+    },
+    "death_whiteout_19": {
+      "samus/body": {
+        "e7d610/97": "efefef",
+        "dead10/98": "efefef",
+        "314263/99": "efefef",
+        "18294a/100": "efefef",
+        "a56b42/101": "efefef",
+        "ffe7bd/102": "efefef",
+        "ffc68c/103": "efefef",
+        "d6945a/104": "efefef",
+        "ffff8c/105": "efefef",
+        "ffffff/106": "efefef",
+        "fff7f7/107": "efefef",
+        "ffefef/108": "efefef",
+        "ffdede/109": "efefef",
+        "ffd6d6/110": "efefef",
+        "ffcece/111": "efefef"
+      }
+    },
+    "death_whiteout_20": {
+      "samus/body": {
+        "e7d610/97": "f7f7f7",
+        "dead10/98": "f7f7f7",
+        "314263/99": "f7f7f7",
+        "18294a/100": "f7f7f7",
+        "a56b42/101": "f7f7f7",
+        "ffe7bd/102": "f7f7f7",
+        "ffc68c/103": "f7f7f7",
+        "d6945a/104": "f7f7f7",
+        "ffff8c/105": "f7f7f7",
+        "ffffff/106": "f7f7f7",
+        "fff7f7/107": "f7f7f7",
+        "ffefef/108": "f7f7f7",
+        "ffdede/109": "f7f7f7",
+        "ffd6d6/110": "f7f7f7",
+        "ffcece/111": "f7f7f7"
+      }
+    },
+    "death_whiteout_21": {
+      "samus/body": {
+        "e7d610/97": "ffffff",
+        "dead10/98": "ffffff",
+        "314263/99": "ffffff",
+        "18294a/100": "ffffff",
+        "a56b42/101": "ffffff",
+        "ffe7bd/102": "ffffff",
+        "ffc68c/103": "ffffff",
+        "d6945a/104": "ffffff",
+        "ffff8c/105": "ffffff",
+        "ffffff/106": "ffffff",
+        "fff7f7/107": "ffffff",
+        "ffefef/108": "ffffff",
+        "ffdede/109": "ffffff",
+        "ffd6d6/110": "ffffff",
+        "ffcece/111": "ffffff"
+      }
+    },
+    "suit_starting_0": {
+      "samus/body": {
+        "dead10/65": "733100",
+        "e7d610/66": "ffce00",
+        "ffff8c/67": "290029",
+        "ff63f7/68": "00ff73",
+        "d6945a/69": "426b42",
+        "ffc68c/70": "ffe7ad",
+        "427b84/71": "94b594",
+        "6b9ca5/72": "739473",
+        "8cbdc6/73": "de2900",
+        "084273/74": "de8400",
+        "105294/75": "734200",
+        "0863b5/76": "b58400",
+        "188cd6/77": "214221",
+        "29a5ef/78": "a51800",
+        "4ac6ff/79": "6b0000"
+      }
+    },
+    "beams_starting_0": {
+      "samus/body": {
+        "e7d610/97": "d6d6ff",
+        "dead10/98": "00b5ff",
+        "314263/99": "007bde",
+        "18294a/100": "0039ad",
+        "a56b42/101": "73deff",
+        "ffe7bd/102": "52c6e7",
+        "ffc68c/103": "299cce",
+        "d6945a/104": "108cbd",
+        "ffff8c/105": "00efff",
+        "ffffff/106": "00def7",
+        "fff7f7/107": "00ceef",
+        "ffefef/108": "00ade7",
+        "ffdede/109": "009cde",
+        "ffd6d6/110": "8ce7ff",
+        "ffcece/111": "000000"
+      }
+    },
+    "hurt_hurt_0": {
+      "samus/body": {
+        "dead10/65": "dedece",
+        "e7d610/66": "e7e7d6",
+        "ffff8c/67": "f7f7e7",
+        "ff63f7/68": "ffffef",
+        "d6945a/69": "d6d6ce",
+        "ffc68c/70": "efefde",
+        "427b84/71": "c6c6bd",
+        "6b9ca5/72": "d6d6c6",
+        "8cbdc6/73": "deded6",
+        "084273/74": "b5b5ad",
+        "105294/75": "b5b5b5",
+        "0863b5/76": "bdbdb5",
+        "188cd6/77": "c6c6bd",
+        "29a5ef/78": "cecec6",
+        "4ac6ff/79": "dedece"
+      }
+    }
+  }
+}
